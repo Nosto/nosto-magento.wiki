@@ -20,5 +20,4 @@ When doing new releases of the extension, you need to check the following:
 		* The name of the script file should follow the standard
 		"upgrade-[old.version.number]-[new.version.number].php"
 
-When these things are done, the new release package can be exported from a Magento installation backend at:
-"System -> Magento Connect -> Package Extensions"
+When these things are done, follow the instructions in [[Package Extensions]]
