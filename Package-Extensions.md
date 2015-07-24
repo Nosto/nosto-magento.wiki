@@ -18,10 +18,127 @@ The following information should be entered in the exporter:
     * License URI
         * Enter: "http://opensource.org/licenses/osl-3.0.php"
 * Release Info
+    * Release Version
+        * Enter the version number exactly as in the config.xml file (format x.x.x)
+    * Release Stability
+        * Choose: "Stable"
+    * Notes
+        * Enter a bullet list of changes that the new version introduces, basically the same as the changelog in the README file
 * Authors
+    * Name
+        * Enter: "Nosto"
+    * User
+        * Enter: "nosto" (must be the same as the user that uploads the package to Magento Connect)
+    * Email
+        * Enter: "magento@nosto.com"
 * Dependencies
+    * PHP Version
+        * Minimun
+            * Enter: "5.2.0"
+        * Maximum
+            * Enter: "6.0.0"
+    * Packages
+        * Package
+            * Enter: "Mage_Core_Modules"
+        * Channel
+            * Enter: "community"
+        * Min
+            * Enter: "1.6.0.0"
+        * Max
+            * Enter the newest supported version of Magento
+        * Files
+            * Leave empty
 * Contents
+    * The main module files
+        * Target
+            * Choose: "Magento community module file" 
+        * Path
+            * Enter: "Nosto" 
+        * Type
+            * Choose: "Recursive dir" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty
+    * Layout file
+        * Target
+            * Choose: "Magento user interface" 
+        * Path
+            * Enter: "adminhtml/default/default/template/nostotagging" 
+        * Type
+            * Choose: "Recursive dir" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * Layout file
+        * Target
+            * Choose: "Magento user interface" 
+        * Path
+            * Enter: "adminhtml/default/default/layout/nostotagging.xml" 
+        * Type
+            * Choose: "File" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * Layout file
+        * Target
+            * Choose: "Magento user interface" 
+        * Path
+            * Enter: "frontend/base/default/template/nostotagging" 
+        * Type
+            * Choose: "Recursive dir" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * Layout file
+        * Target
+            * Choose: "Magento user interface" 
+        * Path
+            * Enter: "frontend/base/default/layout/nostotagging.xml" 
+        * Type
+            * Choose: "File" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * Global config
+        * Target
+            * Choose: "Magento global configuration" 
+        * Path
+            * Enter: "modules/Nosto_Tagging.xml" 
+        * Type
+            * Choose: "File" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * Nosto SDK
+        * Target
+            * Choose: "Magento PHP library file" 
+        * Path
+            * Enter: "nosto" 
+        * Type
+            * Choose: "Recursive dir" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
+    * JavaScript files
+        * Target
+            * Choose: "Magento other" 
+        * Path
+            * Enter: "js/nosto" 
+        * Type
+            * Choose: "Recursive dir" 
+        * Include
+            * Leave empty 
+        * Ignore
+            * Leave empty 
 * Load Local Package
+    * Leave empty
 
 For more information on creating and maintaining Magento extensions, please refer to the official documentation at:
 http://www.magentocommerce.com/magento-connect/create_your_extension/
