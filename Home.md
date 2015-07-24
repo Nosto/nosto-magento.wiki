@@ -1,4 +1,4 @@
-Welcome to the nosto-magento-extension wiki!
+Welcome to the Personalization for Magento wiki!
 
 * [[Installing]]
     * [[Configuring]]
