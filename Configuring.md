@@ -1,3 +1,5 @@
+## Nosto Account setup
+
 The extension creates a new menu item, to the backend top menu, during installation. Note that you may have to clear the cache for the menu item to show up.
 
 By clicking the menu item, you will be redirected to the Nosto account configuration page were you can create and manage your Nosto accounts. You will need a Nosto account for each store view in the installation.
@@ -9,3 +11,7 @@ You can also connect and existing Nosto account to a store, by using the link be
 This concludes the needed configurations in Magento. Now you should be able to view the default recommendations in your stores frontend by clicking the preview button on the page.
 
 You can read more about how to modify Nosto to suit your needs in our support center, where you will find Magento related documentation and guides.
+
+## Advanced configuration
+
+There is also a advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour.
