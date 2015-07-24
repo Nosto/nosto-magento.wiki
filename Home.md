@@ -1,7 +1,11 @@
 Welcome to the Personalization for Magento wiki!
 
 * [[Installing]]
-    * [[Configuring]]
+    * [[Magento Connect]]
+    * [[Local]]
+    * [[Repository]]
+* [[Configuring]]
+* [[Extending]]
 * [[New Releases]]
     * [[Package Extensions]]
-    * [[Magento Connect]]
+    * [[Magento Connect Marketplace]]
