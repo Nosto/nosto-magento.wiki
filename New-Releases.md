@@ -1,5 +1,3 @@
-# New releases
-
 When doing new releases of the extension, you need to check the following:
 
 1. The extension version number
