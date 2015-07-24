@@ -1,6 +1,8 @@
 New release packages of the extension are exported from a Magento installation backend. Navigate to "System -> Magento Connect -> Package Extensions" to open up the exporter.
 
-The following information should be entered in the exporter:
+Before going forward, please make sure you have the latest version of the extension installed in Magento, as it is the current installed version that will be exported. It is critical to check the Nosto SDK version separately, as it is a separate project added as a dependency to the extension. Also, make sure the .env file is not present in the SDK when doing the export, as it will then be included in the release package and everyone who installs it will use URLs and other variables configured in the environment file.
+
+The following information should be entered in the package exporter:
 
 * Package Info
     * Name
@@ -145,3 +147,5 @@ Note: clicking "Save Data and Create Package" can sometimes cause an error to be
 
 For more information on creating and maintaining Magento extensions, please refer to the official documentation at:
 http://www.magentocommerce.com/magento-connect/create_your_extension/
+
+See section [[Magento Connect]] for guidelines on releasing the package to the Magento Connect store.
