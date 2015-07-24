@@ -49,7 +49,7 @@ The following information should be entered in the exporter:
         * Files
             * Leave empty
 * Contents
-    * The main module files
+    * Main module files
         * Target
             * Choose: "Magento community module file" 
         * Path
@@ -60,7 +60,7 @@ The following information should be entered in the exporter:
             * Leave empty 
         * Ignore
             * Leave empty
-    * Layout file
+    * Layout files
         * Target
             * Choose: "Magento user interface" 
         * Path
@@ -71,7 +71,7 @@ The following information should be entered in the exporter:
             * Leave empty 
         * Ignore
             * Leave empty 
-    * Layout file
+    * Layout files
         * Target
             * Choose: "Magento user interface" 
         * Path
@@ -82,7 +82,7 @@ The following information should be entered in the exporter:
             * Leave empty 
         * Ignore
             * Leave empty 
-    * Layout file
+    * Layout files
         * Target
             * Choose: "Magento user interface" 
         * Path
@@ -93,7 +93,7 @@ The following information should be entered in the exporter:
             * Leave empty 
         * Ignore
             * Leave empty 
-    * Layout file
+    * Layout files
         * Target
             * Choose: "Magento user interface" 
         * Path
@@ -139,6 +139,9 @@ The following information should be entered in the exporter:
             * Leave empty 
 * Load Local Package
     * Leave empty
+
+After entering all the information, click "Save Data and Create Package". This will create a .tgz release package in the Magento installation, under "/var/connect/Nosto_Tagging-x.x.x.tgz". This package can then be uploaded to Magento Connect to make the release available in the store.
+Note: clicking "Save Data and Create Package" can sometimes cause an error to be shown, but you an ignore this and just click the button again and the package will be successfully created.
 
 For more information on creating and maintaining Magento extensions, please refer to the official documentation at:
 http://www.magentocommerce.com/magento-connect/create_your_extension/
