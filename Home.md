@@ -9,3 +9,4 @@ Welcome to the Personalization for Magento wiki!
 * [[New Releases]]
     * [[Package Extensions]]
     * [[Magento Connect Marketplace]]
+* [[FAQ]]
