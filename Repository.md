@@ -1,0 +1,3 @@
+For development purposes the plugin can be installed directly from the GitHub repository by cloning the project to your server. For the extension to work, it's dependencies also need to be installed. For this we recommend using [composer](https://getcomposer.org/), which is a dependency manager for PHP. By executing composer install in the root folder of the cloned extension, the dependencies will automatically be fetched and installed in a vendor folder relative to the extension root directory.
+
+After this you need to either copy or symlink the files and folders to the correct locations in Magento. You can following the guidelines in the "modman" file located in the extension root folder.
