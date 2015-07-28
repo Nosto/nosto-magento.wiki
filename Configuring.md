@@ -1,6 +1,6 @@
-## Nosto Account setup
+## Nosto account setup
 
-The extension creates a new menu item, to the backend top menu, during installation. Note that you may have to clear the cache for the menu item to show up.
+The extension creates a new menu item to the admin top menu during installation. Note that you may have to clear the cache for the menu item to show up.
 
 By clicking the menu item, you will be redirected to the Nosto account configuration page were you can create and manage your Nosto accounts. You will need a Nosto account for each store view in the installation.
 
