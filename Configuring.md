@@ -10,8 +10,6 @@ You can also connect and existing Nosto account to a store, by using the link be
 
 You should now be able to view the default recommendations in your stores frontend by clicking the preview button on the page.
 
-You can read more about how to modify Nosto to suit your needs in our support center, where you will find Magento related documentation and guides.
-
 ## Advanced configuration
 
 There is also an advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour:
