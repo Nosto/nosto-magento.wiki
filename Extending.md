@@ -12,4 +12,6 @@ It is worth noticing, that by doing this you will NOT automatically get any upda
 
 ## Moving recommendations
 
+## Disabling recommendations
+
 Coming soon...
