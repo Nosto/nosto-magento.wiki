@@ -4,9 +4,9 @@ You can extend the functionality of the extension by using the Magento override 
 
 Modifying what data is sent to Nosto is easiest done by overriding the block templates used to render the information in the store front. However, for product information this will not be enough. This is because Nosto will also use server-to-server API calls to update product information whenever a product is updated through the admin section of Magento.
 
-### Modifying product data
+### Overriding product data
 
-We recommend creating a mini-extension for updating the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to be created:
+We recommend creating a mini-extension for updating the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
 
 The main module file in `MAGENTO/app/etc/modules/My_Nosto.xml`
 
@@ -98,6 +98,8 @@ And the overridden product model file in `MAGENTO/app/code/local/My/Nosto/Model/
     //        $this->_imageUrl = 'http://example.com/p/example.jpg';
         }
     }
+
+After this you can modify the `Product.php` file according to your needs. Clearing the Magento cache will make the extension work.
 
 ## Moving recommendations
 
