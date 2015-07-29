@@ -1,6 +1,6 @@
-New release packages of the extension are exported from a Magento installation backend. Navigate to "System -> Magento Connect -> Package Extensions" to open up the exporter.
+New release packages of the extension are exported from a Magento installation backend. Navigate to `System -> Magento Connect -> Package Extensions` to open up the exporter.
 
-Before going forward, please make sure you have the latest version of the extension installed in Magento, as it is the current installed version that will be exported. It is critical to check the Nosto SDK version separately, as it is a separate project added as a dependency to the extension. Also, make sure the .env file is not present in the SDK when doing the export, as it will then be included in the release package and everyone who installs it will use URLs and other variables configured in the environment file.
+Before going forward, please make sure you have the latest version of the extension installed in Magento, as it is the current installed version that will be exported. It is critical to check the Nosto SDK version separately, as it is a separate project added as a dependency to the extension. Also, make sure the `.env` file is not present in the SDK when doing the export, as it will then be included in the release package and everyone who installs it will use URLs and other variables configured in the environment file.
 
 The following information should be entered in the package exporter:
 
@@ -142,7 +142,7 @@ The following information should be entered in the package exporter:
 * Load Local Package
     * Leave empty
 
-After entering all the information, click "Save Data and Create Package". This will create a .tgz release package in the Magento installation, under "/var/connect/Nosto_Tagging-x.x.x.tgz". This package can then be uploaded to Magento Connect to make the release available in the store.
+After entering all the information, click "Save Data and Create Package". This will create a .tgz release package in the Magento installation, under `/var/connect/Nosto_Tagging-x.x.x.tgz`. This package can then be uploaded to Magento Connect to make the release available in the store.
 Note: clicking "Save Data and Create Package" can sometimes cause an error to be shown, but you an ignore this and just click the button again and the package will be successfully created.
 
 For more information on creating and maintaining Magento extensions, please refer to the official documentation at:
