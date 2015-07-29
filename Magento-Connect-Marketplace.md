@@ -1,10 +1,10 @@
 To release a new version of the extension to the Magento Connect Marketplace, you do the following:
 
 * Log in to [Magento Connect](https://www.magentocommerce.com/magento-connect/customer/account/login) 
-* Click on `Developers` in the left-hand menu
-* Under the `Manage Extensions` section you can find the extension, click `Edit`
-* Click the `Versions` tab at the top of the page
-* Click the `Add new version` button at the bottom of the page
+* Click on "Developers" in the left-hand menu
+* Under the "Manage Extensions" section you can find the extension, click "Edit"
+* Click the "Versions" tab at the top of the page
+* Click the "Add new version" button at the bottom of the page
 * Fill in the details
     * Version Number
         * Enter exactly the same version number as in the extension you are releasing (config.xml file)
