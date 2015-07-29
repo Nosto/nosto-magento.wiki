@@ -148,4 +148,4 @@ Note: clicking "Save Data and Create Package" can sometimes cause an error to be
 For more information on creating and maintaining Magento extensions, please refer to the official documentation at:
 http://www.magentocommerce.com/magento-connect/create_your_extension/
 
-See section [[Magento Connect]] for guidelines on releasing the package to the Magento Connect store.
+See section [[Magento Connect Marketplace]] for guidelines on releasing the package to the Magento Connect store.
