@@ -18,7 +18,7 @@ To release a new version of the extension to the Magento Connect Marketplace, yo
         * Choose: "Yes"
 * Select the following versions under the "Community" section
     * 1.6 -> newest supported version (same as in extension package dependencies)
-* Select the following version under the "Enterprise" section
+* Select the following versions under the "Enterprise" section
     * 1.11 -> newest supported version (check corresponding version to Community edition)
 * Click the "Continue to upload" button
 * Choose the .tgz release package you want to release and click "Upload and save"
