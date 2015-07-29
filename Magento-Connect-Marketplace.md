@@ -13,7 +13,7 @@ To release a new version of the extension to the Magento Connect Marketplace, yo
     * Release Notes Title
         * Enter: "Release Notes X.X.X" (replace X.X.X with real version number)
     * Release Notes
-        * Copy the same release notes as in the extension README file
+        * Copy the same release notes as in the extension README file for the version you are releasing
     * Show on Frontend
         * Choose: "Yes"
 * Select the following versions under the "Community" section
