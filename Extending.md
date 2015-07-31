@@ -113,7 +113,7 @@ Example:
 
 Overriding the logged in customer tagging.
 
-Copy `/app/design/frontend/base/default/template/nostotagging/category.phtml` to `/app/design/frontend/THEME/default/template/nostotagging/category.phtml` and then edit the file.
+Copy `/app/design/frontend/base/default/template/nostotagging/customer.phtml` to `/app/design/frontend/THEME/default/template/nostotagging/customer.phtml` and then edit the file.
 
 ## Moving recommendations
 
