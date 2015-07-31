@@ -9,3 +9,7 @@ When developing or testing the extension it may be useful to connect it to your 
 The sample `.env` file can viewed at https://github.com/Nosto/php-sdk/blob/master/src/.env.example
 
 Note that you can only have one .env file at a time, and if you wish to switch between environments you can copy them into `.env.[environment]` files. This way you can switch the environment by replacing the .env with the correct .env.[environment] file.
+
+Resources
+
+* http://devdocs.magento.com/guides/m1x/magefordev/mage-for-dev-1.html
