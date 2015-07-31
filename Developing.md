@@ -1,3 +1,5 @@
+It's recommended to install the extension from the repository when developing, please read the [install section](https://github.com/Nosto/nosto-magento-extension/wiki/Installing#repository).
+
 When developing or testing the extension it may be useful to connect it to your local Nosto environment  or the the staging environment instead of the live one. This can be done by modying a "Dot Env" (.env) file in the Nosto SDK that the extension uses. After having installed the extension in Magento, copy `MAGENTO/lib/nosto/php-sdk/src/.env.example` to `MAGENTO/lib/nosto/php-sdk/src/.env` and modify the parameters.
 
 * `NOSTO_SERVER_URL` is the Nosto url used in the store front 
