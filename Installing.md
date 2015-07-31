@@ -18,7 +18,7 @@ The extension can also be installed as a local package by uploading the extensio
 
 The extension package archive can be obtained from the projects [releases](https://github.com/Nosto/nosto-magento-extension/releases) page on GitHub.
 
-Note: do NOT download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
+Note: do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
 
 ## Repository
 
@@ -26,4 +26,4 @@ For development purposes the plugin can be installed directly from the GitHub re
 
 After this you need to either copy or symlink the files and folders to the correct locations in Magento. You can following the guidelines in the "modman" file located in the extension root folder.
 
-Symlinking the files allows you to keep the repository intact and makes it easier to commit&push changes.
+Symlinking the files allows you to keep the repository intact and makes it easier to commit & push changes.
