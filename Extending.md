@@ -81,10 +81,15 @@ And the overridden product model file in `/app/code/local/My/Nosto/Model/Meta/Pr
              * product recommendations.
              *
              * The format of "tag2" and "tag3" is an array containing string values.
+             *
+             * If you have a custom attribute (string value) stored in the Magento 
+             * product model, it can be added to a tag field like this:
+             *
+             * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
              */
     //        $this->_tags['tag2'] = array('example1', 'example2');
     //        $this->_tags['tag3'] = array('example3');
-    
+
             /*
              * Example 2
              *
