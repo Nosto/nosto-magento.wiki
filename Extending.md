@@ -101,6 +101,20 @@ And the overridden product model file in `MAGENTO/app/code/local/My/Nosto/Model/
 
 After this you can modify the `Product.php` file according to your needs. Clearing the Magento cache will make the extension work.
 
+### Overriding block templates
+
+The block templates includes all the meta-data ("tagging") that is placed in your store, and sent to Nosto while your users are browsing the pages. The tagging is populated automatically, but if you wish to do some customisation it is easy to override these templates. 
+
+This is done by simply copying the template file into your theme directory and editing it. Magento will know about the overridden file automatically after the cache is cleared.
+
+Please note that the product tagging should be overridden as describe in the previous section. This is important because product data is also transferred to Nosto using an API and not only through the tagging. If you only override the block template, then Nosto will receive mixed information about the same products.
+
+Example:
+
+Overriding the logged in customer tagging.
+
+Copy `MAGENTO/app/design/frontend/base/default/template/nostotagging/category.phtml` to `MAGENTO/app/design/frontend/THEME/default/template/nostotagging/category.phtml` and then edit the file.
+
 ## Moving recommendations
 
 To move the default recommendation blocks on your site, you can define the new positions in your theme `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, just create it. Then define the rules inside the `<layout>` section.
