@@ -15,4 +15,4 @@ You should now be able to view the default recommendations in your stores fronte
 There is also an advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour:
 
 * Image version
-    * This option determines which of the Magento image types is to be used for the product images in Nosto
+    * This option determines which of the Magento image types is to be used for the product images in Nosto (Base Image is selected by default)
