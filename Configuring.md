@@ -4,11 +4,15 @@ The extension creates a new menu item to the admin top menu during installation.
 
 By clicking the menu item, you will be redirected to the Nosto account configuration page were you can create and manage your Nosto accounts. You will need a Nosto account for each store view in the installation.
 
+<img width="1440" alt="screen shot 2015-07-31 at 08 41 28" src="https://cloud.githubusercontent.com/assets/3352265/9001429/fa7b3996-375f-11e5-95f8-a187e25c4f3b.png">
+
 Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need to enter your own email to be able to activate your account. After clicking install, the window will refresh and show the account configuration.
 
 You can also connect and existing Nosto account to a store, by using the link below the install button. This will take you to Nosto where you choose the account to connect, and you will then be redirected back where you will see the same configuration screen as when having created a new account.
 
 You should now be able to view the default recommendations in your stores frontend by clicking the preview button on the page.
+
+<img width="1440" alt="screen shot 2015-07-31 at 08 43 18" src="https://cloud.githubusercontent.com/assets/3352265/9001440/36b246fc-3760-11e5-9053-aec641342188.png">
 
 ## Advanced configuration
 
