@@ -8,7 +8,7 @@ Modifying what data is sent to Nosto is easiest done by overriding the block tem
 
 We recommend creating a mini-extension for updating the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
 
-The main module file in `MAGENTO/app/etc/modules/My_Nosto.xml`
+The main module file in `/app/etc/modules/My_Nosto.xml`
 
     <?xml version="1.0"?>
     <config>
@@ -23,7 +23,7 @@ The main module file in `MAGENTO/app/etc/modules/My_Nosto.xml`
         </modules>
     </config>
 
-The module config file in `MAGENTO/app/code/local/My/Nosto/etc/config.xml`
+The module config file in `/app/code/local/My/Nosto/etc/config.xml`
 
     <?xml version="1.0"?>
     <config>
@@ -43,7 +43,7 @@ The module config file in `MAGENTO/app/code/local/My/Nosto/etc/config.xml`
         </global>
     </config>
 
-And the overridden product model file in `MAGENTO/app/code/local/My/Nosto/Model/Meta/Product.php`
+And the overridden product model file in `/app/code/local/My/Nosto/Model/Meta/Product.php`
 
     <?php
     
@@ -113,7 +113,7 @@ Example:
 
 Overriding the logged in customer tagging.
 
-Copy `MAGENTO/app/design/frontend/base/default/template/nostotagging/category.phtml` to `MAGENTO/app/design/frontend/THEME/default/template/nostotagging/category.phtml` and then edit the file.
+Copy `/app/design/frontend/base/default/template/nostotagging/category.phtml` to `/app/design/frontend/THEME/default/template/nostotagging/category.phtml` and then edit the file.
 
 ## Moving recommendations
 
