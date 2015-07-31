@@ -86,6 +86,11 @@ And the overridden product model file in `/app/code/local/My/Nosto/Model/Meta/Pr
              * product model, it can be added to a tag field like this:
              *
              * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
+             * 
+             * If you have values stored in a custom model that are linked to the 
+             * product, you could do something like this:
+             * 
+             * $this->_tags['tag2'] = Mage::getModel('my_extension/model')->getProductAttributes($product);
              */
     //        $this->_tags['tag2'] = array('example1', 'example2');
     //        $this->_tags['tag3'] = array('example3');
