@@ -3,3 +3,12 @@
 When the extension encounters an error, it logs it in a separate error log file in Magento. This file can be found under `var/log/nostotagging.log`. Only errors the extension can recover from are logged here, and PHP fatal errors, for example, are logged in the default Magento error logs located in the same directory. This is because these kind of errors stop the execution of the code and Magento's error handler takes over. Fatal errors are only thrown by critical bugs in the extension, which are very rare.
 
 Hint: by installing the free [Log Viewer](http://www.magentocommerce.com/magento-connect/log-viewer-1.html) extension, you can easily view all logs in the admin section of Magento.
+
+## Why am I seeing "Fatal error: Class 'Nosto_Tagging_Model_Resource_Setup' not found" after installing the extension?
+
+If you encounter an error like this, it is most likely due to having the [Magento Compiler](https://kb.magenting.com/content/24/81/en/disable-magento-compiler.html) enabled while installing the extension. Magento does not support having it enabled while making modifications to the installation, such as installing new extensions. You should:
+
+* Disable the compiler
+* Re-install the extension
+* Empty the compiler cache and enable the compiler
+* Re-compile
