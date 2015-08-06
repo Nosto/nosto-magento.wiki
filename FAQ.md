@@ -22,6 +22,4 @@ If you've created an account but are still unable to see the Nosto related marku
 
 1. Open Magento admin panel
 2. Go to "System" > "Cache Management"
-3. Check "All Cache Types" and in the Actions box select "Refresh"
-4. Then select "All Cache types" and in the "Actions" box select "Disable"
-5. Also click the "Flush Magento Cache" and the "Flush Cache Storage" buttons
+3. Click the "Flush Magento Cache" and the "Flush Cache Storage" buttons
