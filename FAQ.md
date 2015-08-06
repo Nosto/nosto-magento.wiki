@@ -14,6 +14,7 @@ If you encounter an error like this, it is most likely due to having the [Magent
 * Re-compile
 
 ## Why can't I see any Nosto related changes in my page source?
+## How can I clear my Magento cache?
 
 If you've created an account but are still unable to see the Nosto related markup and scripts in your page source, this would probably be caused due to Magento's page caching. When you make any modifications to your Magento store, they will not appear immediately unless you clear the cache. The cache can be cleared by following these steps:
 
