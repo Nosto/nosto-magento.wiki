@@ -87,6 +87,10 @@ And the overridden product model file in `/app/code/local/My/Nosto/Model/Meta/Pr
              *
              * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
              * 
+             * Or by fetching the attribute text:
+             * 
+             * $this->_tags['tag2'][] = $product->getAttributeText('my_custom_attribute');
+             * 
              * If you have values stored in a custom model that are linked to the 
              * product, you could do something like this:
              * 
