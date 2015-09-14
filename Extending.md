@@ -1,10 +1,6 @@
-You can extend the functionality of the extension by using the Magento override system. This allows you fine grained control of both the meta-data ("tagging") that is sent to Nosto, as well as the placement of the recommendation elements in the store.
+You can extend the functionality of the extension and modify what data is sent to Nosto.
 
-## Modifying data
-
-Modifying what data is sent to Nosto is easiest done by overriding the block templates used to render the information in the store front. However, for product information this will not be enough. This is because Nosto will also use server-to-server API calls to update product information whenever a product is updated through the admin section of Magento.
-
-### Overriding product data
+## Overriding product data
 
 We recommend creating a mini-extension for updating the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
 
