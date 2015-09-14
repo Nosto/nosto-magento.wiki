@@ -1,7 +1,5 @@
 You can extend the functionality of the extension and modify what data is sent to Nosto.
 
-## Overriding product data
-
 We recommend creating a mini-extension for updating the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
 
 The main module file in `/app/etc/modules/My_Nosto.xml`
