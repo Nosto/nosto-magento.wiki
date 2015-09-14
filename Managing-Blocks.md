@@ -1,4 +1,4 @@
-### Overriding block templates
+## Overriding block templates
 
 The block templates includes all the meta-data ("tagging") that is placed in your store, and sent to Nosto while your users are browsing the pages. The tagging is populated automatically, but if you wish to do some customisation it is easy to override these templates. 
 
@@ -12,7 +12,7 @@ Overriding the logged in customer tagging.
 
 Copy `/app/design/frontend/base/default/template/nostotagging/customer.phtml` to `/app/design/frontend/THEME/default/template/nostotagging/customer.phtml` and then edit the file.
 
-## Moving recommendations
+### Moving recommendations
 
 To move the default recommendation blocks on your site, you can define the new positions in your theme `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, just create it. Then define the rules inside the `<layout>` section.
 
@@ -37,7 +37,7 @@ Moving the topmost recommendation block on the category page to be positioned af
         </reference>
     </nosto_move_category_recommendations>
 
-## Removing recommendations
+### Removing recommendations
 
 To remove the default recommendation blocks from being rendered by the extension, you can remove them from the layout. This is useful in case you wish to include the recommendations yourself in your theme, but want to keep the rest of the extension functionality.
 
