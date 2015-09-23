@@ -4,7 +4,7 @@ When doing new releases of the extension, you need to check the following:
 	* Always change the version number when doing a new release
 	* The version numbering follows the semantic versioning standard (http://semver.org/)
 	* The version number is located in "app/code/community/Nosto/Tagging/etc/config.xml"
-	* Always add a changelog entry in the README file for each new version
+	* Always add an entry in the CHANGELOG.md file for each new version
 	* When creating the release package, you MUST use the exact same version number as in the config.xml file
 2. Possible update scripts
 	* If the changes to the extension require database changes, structural or content,
