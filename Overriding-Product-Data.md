@@ -23,7 +23,7 @@ The module config file in `/app/code/local/My/Nosto/etc/config.xml`
     <config>
         <modules>
             <My_Nosto>
-                <version>0.0.1</version>
+                <version>0.1.0</version>
             </My_Nosto>
         </modules>
         <global>
