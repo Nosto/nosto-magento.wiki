@@ -2,8 +2,8 @@ Welcome to the Personalization for Magento wiki!
 
 * [[Installing]]
 * [[Configuring]]
-* [[Overriding Product Data]]
 * [[Managing Blocks]]
+* [[Overriding Product Data]]
 * [[Developing]]
 * [[New Releases]]
     * [[Package Extensions]]
