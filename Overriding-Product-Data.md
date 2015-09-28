@@ -93,7 +93,7 @@ And the overridden product model file in `/app/code/local/My/Nosto/Model/Meta/Pr
     //        $this->_tags['tag2'] = array('example1', 'example2');
     //        $this->_tags['tag3'] = array('example3');
 
-            // This can be removed when implementing this model, it's here only to
+            // This can be removed when implementing this extension, it's here only to
             // check that the override works when implemented.
             $this->_tags['tag3'][] = 'nosto';
 
