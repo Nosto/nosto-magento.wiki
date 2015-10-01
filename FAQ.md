@@ -34,3 +34,10 @@ This is commonly caused by having the skip-saleable-check flag enabled. Please n
 In order to disable this, please run:
 
 `Mage::helper('catalog/product')->setSkipSaleableCheck(false)`
+
+
+## How can I delete all the Nosto configuration from the DB?
+
+Use the following SQL to remove all the configuration:
+
+`DELETE FROM core_config_data WHERE path LIKE 'nosto_tagging/%';`
