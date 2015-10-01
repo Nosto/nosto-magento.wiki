@@ -23,3 +23,14 @@ If you've created an account but are still unable to see the Nosto related marku
 1. Open Magento admin panel
 2. Go to "System" > "Cache Management"
 3. Click the "Flush Magento Cache" and the "Flush Cache Storage" buttons
+
+
+## Why does Nosto report my products as in stock even though the product is out of stock?
+
+This is commonly caused by having the skip-saleable-check flag enabled. Please note this flag is disabled by default. The skip-saleable-check configuration can be queried using:
+
+`Mage::helper('catalog/product')->getSkipSaleableCheck()`
+
+In order to disable this, please run:
+
+`Mage::helper('catalog/product')->setSkipSaleableCheck(false)`
