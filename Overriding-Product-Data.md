@@ -4,6 +4,7 @@ We recommend creating a mini-extension for updating the product data that is sen
 
 The main module file in `app/etc/modules/My_Nosto.xml`
 
+```xml
     <?xml version="1.0"?>
     <config>
         <modules>
@@ -16,9 +17,11 @@ The main module file in `app/etc/modules/My_Nosto.xml`
             </My_Nosto>
         </modules>
     </config>
+```
 
 The module config file in `app/code/local/My/Nosto/etc/config.xml`
 
+```xml
     <?xml version="1.0"?>
     <config>
         <modules>
@@ -36,9 +39,11 @@ The module config file in `app/code/local/My/Nosto/etc/config.xml`
             </models>
         </global>
     </config>
+```
 
 And the overridden product model file in `app/code/local/My/Nosto/Model/Meta/Product.php`
 
+```php
     <?php
     
     /**
@@ -110,5 +115,6 @@ And the overridden product model file in `app/code/local/My/Nosto/Model/Meta/Pro
     //        $this->_imageUrl = 'http://example.com/p/example.jpg';
         }
     }
+```
 
 After this, you can modify the `Product.php` file according to your needs. Clearing the Magento cache will make the extension work.
