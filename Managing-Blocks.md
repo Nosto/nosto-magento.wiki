@@ -20,6 +20,7 @@ Example:
 
 Moving the topmost recommendation block on the category page to be positioned after the bottommost one.
 
+```xml
     <catalog_category_default>
         <update handle="nosto_move_category_recommendations" />
     </catalog_category_default>
@@ -36,6 +37,7 @@ Moving the topmost recommendation block on the category page to be positioned af
             </action>
         </reference>
     </nosto_move_category_recommendations>
+```
 
 ### Removing recommendations
 
@@ -43,6 +45,7 @@ To remove the default recommendation blocks from being rendered by the extension
 
 To remove them from the layout, open the `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, just create it. Then add the following lines inside the `<layout>` section of the file. 
 
+```xml
     <default>
         <reference name="content">
             <action method="unsetChild"><name>nosto.page.top</name></action>
@@ -91,5 +94,6 @@ To remove them from the layout, open the `local.xml` file located in your theme 
             <action method="unsetChild"><name>nosto.page.category2</name></action>
         </reference>
     </catalog_category_layered>
+```
 
 Note that you can also just remove the blocks you want to, instead of removing all of them.
