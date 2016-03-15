@@ -1,4 +1,4 @@
-You can customise the prices shown in recommendations by using price variations. If your store has for example 10 % discount for all registered clients you can create for example a price variation "USD_CLIENT". In order to send this custom price variation to Nosto you must create a mini extension (3 files) for you Magento store.
+You can customise the prices shown in recommendations by using price variations. If your store has for example 10 % discount for all registered visitors you can create a price variation "USD_CLIENT". In order to send this custom price variation to Nosto you must create a mini extension (3 files) for you Magento store.
 
 Please note that using custom price variations requires at least plug-in version 3.0.0-RC2.   
 
