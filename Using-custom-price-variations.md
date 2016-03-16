@@ -41,7 +41,7 @@ The module config file in `app/code/local/My/NostoVariation/etc/config.xml`
 </config>
 ```
 
-And the overridden variation block file in `app/code/local/My/Nosto/Model/Meta/Product.php`
+And the overridden variation block file in `app/code/local/My/NostoVariation/Block/Variation.php`
 
 ```php
 <?php
