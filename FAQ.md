@@ -41,3 +41,38 @@ In order to disable this, please run:
 Use the following SQL to remove all the configuration:
 
 `DELETE FROM core_config_data WHERE path LIKE 'nosto_tagging/%';`
+
+## How can I create an account if my admin is non-functional due to JS errors?
+
+The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that your admin isn't working due to JS errors, you can use the following script as a temporary workaround. 
+
+Simply replace the email at the end of the script, navigate to the correct store-view in the Magento admin and paste the script into your browser's console.
+
+**Please exercise caution when using this script**
+
+```javascript
+function post(path, params, method) {
+    method = method || "post"; // Set method to post by default if not specified.
+    var form = document.createElement("form");
+    form.setAttribute("method", method);
+    form.setAttribute("action", path);
+
+    for(var key in params) {
+        if(params.hasOwnProperty(key)) {
+            var hiddenField = document.createElement("input");
+            hiddenField.setAttribute("type", "hidden");
+            hiddenField.setAttribute("name", key);
+            hiddenField.setAttribute("value", params[key]);
+
+            form.appendChild(hiddenField);
+         }
+    }
+
+    document.body.appendChild(form);
+    form.submit();
+}
+
+data = {};
+data.email = 'test@nosto.com';
+data.form_key = window.FORM_KEY;
+post(Nosto.settings.urls.createAccount, data, 'POST')```
