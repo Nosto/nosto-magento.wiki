@@ -75,4 +75,5 @@ function post(path, params, method) {
 data = {};
 data.email = 'test@nosto.com';
 data.form_key = window.FORM_KEY;
-post(Nosto.settings.urls.createAccount, data, 'POST')```
+post(Nosto.settings.urls.createAccount, data, 'POST')
+```
