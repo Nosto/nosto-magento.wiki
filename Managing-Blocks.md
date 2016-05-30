@@ -97,3 +97,53 @@ To remove them from the layout, open the `local.xml` file located in your theme 
 ```
 
 Note that you can also just remove the blocks you want to, instead of removing all of them.
+
+### Using direct include for loading Nosto
+
+In some cases it makes sense to include script directly instead of using the regular embed script to load Nosto. There might be for example conflicting javascript that prevents Nosto scrip from loading. In order to use the direct include script you must create a custom template file and change Magento config to use the custom template.
+
+Create file `/app/design/frontend/base/default/template/local/nosto-direct-include.phtml` and copy paste following content into the file. If the local directory doesn't exist, you can simply create it. 
+
+```php
+<?php
+/**
+ * Nosto direct include
+ * @var $this Nosto_Tagging_Block_Embed
+ */
+?>
+
+<?php if ($this->getServerAddress() && $this->getAccountName()): ?>
+    <script type="text/javascript" src="//<?php echo $this->getServerAddress() ?>/include/<?php echo $this->getAccountName(); ?>" async></script>
+<?php endif; ?>
+```
+
+To to make Nosto extension to use this file open the `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, please create it. Then add the following lines inside the `<layout>` section of the file.
+
+```xml
+    <default>
+        <!-- Overrides Nosto embed script -->
+        <reference name="nosto.embed">
+            <action method="setTemplate">
+                <template>local/nosto-direct-include.phtml</template>
+            </action>
+        </reference>
+    </default>
+```
+
+If you created the `local.xml` file and your installation doesn't have any other local customisations the contents of `local.xml` should look like this
+
+```xml
+<?xml version="1.0"?>
+<layout version="1.0.0">
+    <default>
+        <!-- Overrides Nosto embed script -->
+        <reference name="nosto.embed">
+            <action method="setTemplate">
+                <template>local/nosto-direct-include.phtml</template>
+            </action>
+        </reference>
+    </default>
+</layout>
+```
+
+After you have done the changes described above clear you cache and verify that Nosto works normally.
