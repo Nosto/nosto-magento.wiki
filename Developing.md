@@ -15,3 +15,24 @@ Note that you can only have one .env file at a time, and if you wish to switch b
 Resources
 
 * http://devdocs.magento.com/guides/m1x/magefordev/mage-for-dev-1.html
+
+## Javascript development
+In order to make changes to javascript files you must first modify the layout files so that the javascript sources are pointing to the not minified versions of the files. If you for example need to make changes to the iframe handler (`js/nosto/iframeHandler.min.js`) do the following modifications to `app/design/adminhtml/default/default/layout/nostotagging.xml`.
+
+```xml
+<config>
+    <!-- Nosto main menu link page -->
+    <adminhtml_nosto_index>
+        <!-- Add JavaScript file -->
+        <reference name="head">
+            <action method="addJs"><script>nosto/iframeResizer.min.js</script></action>
+            <!-- ToDo - change back after minifying -->
+            <!--<action method="addJs"><script>nosto/iframeHandler.min.js</script></action>-->
+            <action method="addJs"><script>nosto-src/iframeHandler.js</script></action>
+        </reference>
+```    
+Make sure the `nosto-src` directory is symlinked from `$mage_root/js/` correctly to `js/nosto-src` in Nosto extension.   
+
+Once you have made the changes to javascript file the files must be minified using [Grunt](http://gruntjs.com/). Simply run `grunt uglify` in the extension root folder and change you layout files again to point to the minified versions.
+
+Please note that currently only the `iframeHandler.js` can be minified with grunt.  
