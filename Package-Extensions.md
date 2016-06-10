@@ -1,3 +1,14 @@
+## Using Phing (recommended)
+The recommended way of packaging the extension is by using [Phing](https://www.phing.info/). Phing uses [Magazine](https://github.com/mridang/magazine) to create the actual package ready for Magento Connect. Using Phing is super simple. Simply update your dependencies (`composer install`) and run following command in the extension's root directory.
+
+```bash
+./lib/bin/phing -verbose -Dversion=X.Y.Z
+```   
+
+The version parameter must match the version number you have in the `app/code/community/Nosto/Tagging/etc/config.xml` and in the `magazine.json`. 
+
+## Using Magento Connect packaging functionality
+
 New release packages of the extension are exported from a Magento installation backend. Navigate to `System -> Magento Connect -> Package Extensions` to open up the exporter.
 
 Before going forward, please make sure you have the latest version of the extension installed in Magento, as it is the current installed version that will be exported. It is critical to check the Nosto SDK version separately, as it is a separate project added as a dependency to the extension. Also, make sure the `.env` file is not present in the SDK when doing the export, as it will then be included in the release package and everyone who installs it will use URLs and other variables configured in the environment file.
