@@ -2,7 +2,7 @@ When using multi-currency (using exchange rates), please check the following:
 
 ## In Magento
 
-1. Ensure that the `current_price_variation` tagging is present on all pages. This element denotes the current currency in the context. Changing the currency of the store should change this to denote the correct currency.
+1. Ensure that the `nosto_variation` tagging is present on all pages. This element denotes the current currency in the context. Changing the currency of the store should change this to denote the correct currency.
 
 2. Ensure that the product tagging has the `variation_id` tagging. This element denotes the base currency of the website (not store-view). 
 
