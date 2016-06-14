@@ -1,4 +1,4 @@
-When using multi-currency, please check the following:
+When using multi-currency (using exchange rates), please check the following:
 
 ## In Magento
 
