@@ -147,3 +147,44 @@ If you created the `local.xml` file and your installation doesn't have any other
 ```
 
 After you have done the changes described above clear you cache and verify that Nosto works normally.
+
+### Disabling the customer tagging
+
+Create file `/app/design/frontend/base/default/template/local/empty-customer.phtml` and copy paste following content into the file. If the directory `local` doesn't exist, you can simply create it. 
+
+```php
+<?php
+/**
+ * Nosto customer tagging - disabled
+ */
+?>
+<!-- Nosto customer tagging is disabled -->
+```
+
+To to make Nosto extension to use this template file open the `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, please create it. Then add the following lines inside the `<layout>` section of the file.
+
+```xml
+    <default>
+        <reference name="nosto.customer">
+            <action method="setTemplate">
+                <template>local/empty-customer.phtml</template>
+            </action>
+        </reference>
+    </default>
+```
+
+If you created the `local.xml` from scratch and your installation doesn't have any other local customisations the contents of `local.xml` should look like this
+
+```xml
+<?xml version="1.0"?>
+<layout version="1.0.0">
+    <default>
+        <reference name="nosto.customer">
+            <action method="setTemplate">
+                <template>local/empty-customer.phtml</template>
+            </action>
+        </reference>
+    </default>
+</layout>```
+
+After you have done the changes described above clear your store cache and verify that Nosto works normally. Also try to login to your store as a customer and double check that customer tagging does not exist in source code.
