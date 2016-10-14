@@ -20,16 +20,15 @@ The extension package archive can be obtained from the projects [releases](https
 
 Note: do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
 
-## Repository + Modman
+## Modman
 
-For development purposes the plugin can be installed directly from the GitHub repository by cloning the project to your server. For the extension to work, it's dependencies also need to be installed. For this, we recommend using [composer](https://getcomposer.org/), which is a dependency manager for PHP. By executing `composer install` in the root folder of the cloned extension, the dependencies will automatically be fetched and installed in a vendor folder relative to the extension root directory.
+For development purposes the plugin can be installed directly from the GitHub repository by cloning the project and using Modman. For the extension to work, it's dependencies also need to be installed by running `composer install` in the plugin's root directory. Also make sure the symlinks are allowed in your Magento installation and [Modman](https://github.com/colinmollenhour/modman) is installed.
 
-Having done this, you need to either copy or symlink the files and folders to the correct locations in Magento. In order to allow Magento to use symlinks, enable it from the Magento administration console by navigating to  System > Configuration > Advanced > Developer and enabling "Allow Symlinks".
+Here are the steps to install Nosto's Magento extension via Modman:
 
-We recommend using Modman for creating the symlinks and the plugin itself ships with a `modman` configuration file. Assuming you have Modman installed, follow the given steps to begin using the extension.
+1. Execute `modman init` to initialize Modman in your Magento installation root directory
+2. To clone the this repo execute `modman clone git@github.com:Nosto/nosto-magento.git`, again in your Magento installation root directory. You will see some errors about dependencies. Those dependencies will be fixed in the next two steps.
+3. To install the dependencies required by the extension navigate to `.modman/nosto-magento` and inside that directory run `composer install`
+4. The final step is to fix the Modman symlinks. Navigate back your Magento installation root directory and run `modman repair`.
 
-1. Execute `modman init` to initialize Modman in your Magento root directory
-2. Execute `modman link /home/colin/modules/Nosto_Tagging` by replacing the sample path with the path where you checked out the repository.
-3. Execute `modman deploy nosto-magento-extension` to set up the extension.
-
-Symlinking the files allows you to keep the repository intact and makes it easier to commit & push changes.
+That's it! You should now have Nosto extension installed into your Magento.  
