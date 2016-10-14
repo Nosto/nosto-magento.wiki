@@ -31,4 +31,4 @@ Here are the steps to install Nosto's Magento extension via Modman:
 3. To install the dependencies required by the extension navigate to `.modman/nosto-magento` and inside that directory run `composer install`
 4. The final step is to fix the Modman symlinks. Navigate back your Magento installation root directory and run `modman repair`.
 
-That's it! You should now have Nosto extension installed into your Magento.  
+That's it! You should now have Nosto extension installed into your Magento. The sources and the repo are located under `.modman/nosto-magento` and you can use it as any other git repository.  
