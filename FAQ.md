@@ -79,3 +79,9 @@ data.email = 'test@nosto.com';
 data.form_key = window.FORM_KEY;
 post(Nosto.settings.urls.createAccount, data, 'POST')
 ```
+
+## How does the extension choose the product image?
+
+The extension, by default, uses the "Base Image". You can select a different image version to be used by visiting the advanced configuration of the extension. You can navigate there by choosing "Configuration" from the "System" menu in the menu bar and then choosing "Nosto", under the "Services" section on the left panel. This option is only available on a store-view level.
+
+![](https://cloud.githubusercontent.com/assets/327432/19802512/bf6b9526-9d0c-11e6-8555-c076aef5ab21.png)
