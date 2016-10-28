@@ -18,5 +18,18 @@ You should now be able to view the default recommendations in your stores fronte
 
 There is also an advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour:
 
-* Image version
-    * This option determines which of the Magento image types is to be used for the product images in Nosto (Base Image is selected by default)
+### Image version
+
+This option determines which of the Magento image types is to be used for the product images in Nosto. By default, it is the "Base Image".
+
+![](https://cloud.githubusercontent.com/assets/327432/19802512/bf6b9526-9d0c-11e6-8555-c076aef5ab21.png)
+
+This panel has tree image version to choose from:
+
+* **Base Image**: The base image is the image version used as the main image on the product detail page.
+* **Small Image**: The small image is the image version used as in the product listings such as category pages and search results.
+* **Thumbnail**: The thumbnail is the image version used as the small image in shopping carts such the cart page or sidebar cart implementations
+
+The extension always fetches the original version of the image and not a resized one. Nosto stores a copy of the original image and resizes, crops and saves the thumbnail to it's CDN.
+
+
