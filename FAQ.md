@@ -98,4 +98,6 @@ https://github.com/Nosto/nosto-magento/blob/develop/app/design/frontend/base/def
 
 These two blocks must be excluded from the FPC. Without exclusion, the previous customer's personal information, and cart-contents will be displayed to the wrong customer and Nosto will leak sensitive private browsing information across sessions. 
 
+The extension also injects some Javascript and some recommendation elements across different parts of the website. The Javascript populates the recommendation elements on the client side (browser) and therefore these are not prone to caching issues.
+
 Due to the huge array of FPC extensions available, it is not possible for the extension to denote which blocks must be hole-punched and you must read your FPC extension's documentation to configure and exclude the aforementioned blocks.
