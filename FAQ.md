@@ -85,3 +85,17 @@ post(Nosto.settings.urls.createAccount, data, 'POST')
 The extension, by default, uses the "Base Image". You can select a different image version to be used by visiting the advanced configuration of the extension. You can navigate there by choosing "Configuration" from the "System" menu in the menu bar and then choosing "Nosto", under the "Services" section on the left panel. This option is only available on a store-view level.
 
 ![](https://cloud.githubusercontent.com/assets/327432/19802512/bf6b9526-9d0c-11e6-8555-c076aef5ab21.png)
+
+
+## How does the extension behave when I use FPC (caching)?
+
+If you are using Magento EE and Magento EE's caching mechanism then the extension ships with hole-punch out of the box. The hole-punching rules for Magento EE's cache can be found here: https://github.com/Nosto/nosto-magento/blob/develop/app/code/community/Nosto/Tagging/etc/cache.xml
+
+If you are using Magento CE or a third-party caching mechanism. It is important that you exclude certain Nosto blocks from caching. The extension injects some hidden markup into the page to denote the currently logged-in customer (using a block named `nosto.customer`) and the current customer's shopping cart contents (using a block named `nosto.cart`). These can be found here:
+
+https://github.com/Nosto/nosto-magento/blob/develop/app/design/frontend/base/default/layout/nostotagging.xml#L56
+https://github.com/Nosto/nosto-magento/blob/develop/app/design/frontend/base/default/layout/nostotagging.xml#L51
+
+These two blocks must be excluded from the FPC. Without exclusion, the previous customer's personal information, and cart-contents will be displayed to the wrong customer and Nosto will leak sensitive private browsing information across sessions. 
+
+Due to the huge array of FPC extensions available, it is not possible for the extension to denote which blocks must be hole-punched and you must read your FPC extension's documentation to configure and exclude the aforementioned blocks.
