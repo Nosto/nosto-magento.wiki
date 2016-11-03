@@ -101,3 +101,12 @@ These two blocks must be excluded from the FPC. Without exclusion, the previous 
 The extension also injects some Javascript and some recommendation elements across different parts of the website. The Javascript populates the recommendation elements on the client side (browser) and therefore these are not prone to caching issues.
 
 Due to the huge array of FPC extensions available, it is not possible for the extension to denote which blocks must be hole-punched and you must read your FPC extension's documentation to configure and exclude the aforementioned blocks.
+
+
+## How is the price and list price calculated?
+
+The extension always uses the lowest price available when it a bundled product, a grouped product or a configurable product. It does not factor in availability of the child variations when calculating the minimum price.
+
+For example, a shirt has three variations - a red shirt for $100, a blue shirt for $200 and a green shirt for $300. The price of the product would always be $100 even if the red shirt was out of stock.
+
+For simple and virtual products, we take the product's price as there are no child variations.
