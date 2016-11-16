@@ -100,6 +100,8 @@ Note that you can also just remove the blocks you want to, instead of removing a
 
 ### Using direct include for loading Nosto
 
+Please note that as of [2.8.0](https://github.com/Nosto/nosto-magento/releases/tag/2.8.0) direct include is built-in and it will be used always.
+
 In some cases it makes sense to include script directly instead of using the regular embed script to load Nosto. There might be for example conflicting javascript that prevents Nosto script from loading. In order to use the direct include script you must create a custom template file and change Magento config to use the custom template.
 
 Create file `/app/design/frontend/base/default/template/local/nosto-direct-include.phtml` and copy paste following content into the file. If the local directory doesn't exist, you can simply create it. 
