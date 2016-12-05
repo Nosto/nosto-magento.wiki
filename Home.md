@@ -6,6 +6,5 @@ Welcome to the Personalization for Magento wiki!
 * [[Overriding Product Data]]
 * [[Developing]]
 * [[New Releases]]
-    * [[Package Extensions]]
     * [[Magento Connect Marketplace]]
 * [[FAQ]]
