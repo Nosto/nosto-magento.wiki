@@ -35,4 +35,22 @@ Make sure the `nosto-src` directory is symlinked from `$mage_root/js/` correctly
 
 Once you have made the changes to javascript file the files must be minified using [Grunt](http://gruntjs.com/). Simply run `grunt uglify` in the extension root folder and change you layout files again to point to the minified versions.
 
-Please note that currently only the `iframeHandler.js` can be minified with grunt.  
+Please note that currently only the `iframeHandler.js` can be minified with grunt.
+
+## Packaging
+
+The recommended way of packaging the extension is by using [Phing](https://www.phing.info/). Phing uses [Magazine](https://github.com/mridang/magazine) to create a Magento Connect compatible package. Using Phing is simple.
+
+First, uppdate your dependencies by running:
+
+```
+composer install
+```
+
+The run following command in the extension's root directory to package the extension.
+
+```bash
+./lib/bin/phing -verbose -Dversion=X.Y.Z
+```   
+
+The version parameter must match the version number you have in the `app/code/community/Nosto/Tagging/etc/config.xml` and in the `magazine.json`. 
