@@ -5,5 +5,4 @@ Welcome to the Personalization for Magento wiki!
 * [[Managing Blocks]]
 * [[Overriding Product Data]]
 * [[Developing]]
-* [[New Releases]]
 * [[FAQ]]
