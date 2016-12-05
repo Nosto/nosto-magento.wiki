@@ -53,4 +53,18 @@ The run following command in the extension's root directory to package the exten
 ./lib/bin/phing -verbose -Dversion=X.Y.Z
 ```   
 
-The version parameter must match the version number you have in the `app/code/community/Nosto/Tagging/etc/config.xml` and in the `magazine.json`. 
+The version parameter must match the version number you have in the `app/code/community/Nosto/Tagging/etc/config.xml` and in the `magazine.json`.
+
+## Releasing
+
+To release a new version of the extension to the Magento Connect Marketplace, you do the following:
+
+Log in to Magento Connect  and click on "Developers" in the left-hand menu. Under the "Manage Extensions" section find the extension and click "Edit". Click the "Versions" tab at the top of the page and then click the "Add new version" button at the bottom of the page. Fill in the release details:
+
+- Version Number: Enter exactly the same version number as in the extension you are releasing (`config.xml` file)
+- Version Stability: "Stable"
+- Release Notes Title: Any title.
+- Release Notes: Any releases notes. For example, the changelog.
+- Show on Frontend: "Yes"
+
+Select all versions from 1.6 to the newest supported version from the "Community" section and select all versions from 1.11 to the newest supported version under the "Enterprise" section. Click the "Continue to upload" button, choose the .tgz release package you want to release and then click "Upload and save".
