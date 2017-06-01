@@ -22,21 +22,25 @@ Note: do **NOT** download the "source code" as that will not include the needed 
 
 ## Modman
 
-For development purposes the plugin can be installed directly from the GitHub repository by cloning the project and using Modman.
+For development purposes the plugin can be installed directly from the GitHub repository by cloning the project and using Modman. 
 
-Nosto for Magento uses Composer managed project. For the extension to work, it's dependencies needs to be installed by using Composer.
+1. Prior to proceeding, Magento must be configured to allow-symlinks. Symlinks can be enabled by navigating to System >> Configuration >> Developer and choosing "Allow Symlinks".
+
+![allow-symlinks](https://cloud.githubusercontent.com/assets/327432/26669954/78bdf898-46b8-11e7-802f-f5563f6118e7.png)
+
+2. Nosto for Magento uses Composer managed project. For the extension to work, it's dependencies needs to be installed by using Composer.
 
 ```
 composer install
 ```
 
-Once the dependencies are installed, the autoloader must be dumped. An explanation of autoloader dumping is outside the scope of this article.
+3. Once the dependencies are installed, the autoloader must be dumped. An explanation of autoloader dumping is outside the scope of this article.
 
 ```
 composer dump-autoload --optimize
 ```
 
-Once the autoloader has been dumped, the `lib` directory must be generated. This is done by using Pearify.
+4. Once the autoloader has been dumped, the `lib` directory must be generated. This is done by using Pearify.
 
 ```
 ./vendor/bin/pearify process .
@@ -44,9 +48,7 @@ Once the autoloader has been dumped, the `lib` directory must be generated. This
 
 A scrolling wall of text will ensue and a `lib` directory will be generated.
 
-Also make sure the symlinks are allowed in your Magento installation and [Modman](https://github.com/colinmollenhour/modman) is installed.
-
-Here are the steps to install Nosto's Magento extension via Modman:
+5. Here are the steps to install Nosto's Magento extension via Modman:
 
 1. Execute `modman init` to initialize Modman in your Magento installation root directory
 2. To clone the this repo execute `modman clone git@github.com:Nosto/nosto-magento.git`, again in your Magento installation root directory. You will see some errors about dependencies. Those dependencies will be fixed in the next two steps.
