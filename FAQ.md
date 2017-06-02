@@ -110,3 +110,9 @@ The extension always uses the lowest price available when it a bundled product, 
 For example, a shirt has three variations - a red shirt for $100, a blue shirt for $200 and a green shirt for $300. The price of the product would always be $100 even if the red shirt was out of stock.
 
 For simple and virtual products, we take the product's price as there are no child variations.
+
+## How hidden categories are handled in Nosto tagging?
+
+Hidden categories are not tagged in Nosto product tagging. If a hidden category has subcategories the subcategories are omitted as well. 
+
+For example if a product belongs category `Accessories/Women/Sunglasses/Police` and `Sunglasses` is hidden, both `Sunglasses` and `Police` are omitted. Thus, product category in Nosto tagging in this example would be `Accessories/Women`    
