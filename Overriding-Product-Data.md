@@ -5,116 +5,116 @@ You must create a small Magento exension for extending or altering the product d
 The main module file in `app/etc/modules/My_Nosto.xml`
 
 ```xml
-    <?xml version="1.0"?>
-    <config>
-        <modules>
-            <My_Nosto>
-                <active>true</active>
-                <codePool>local</codePool>
-                <depends>
-                    <Nosto_Tagging/>
-                </depends>
-            </My_Nosto>
-        </modules>
-    </config>
+<?xml version="1.0"?>
+<config>
+    <modules>
+        <My_Nosto>
+            <active>true</active>
+            <codePool>local</codePool>
+            <depends>
+                <Nosto_Tagging/>
+            </depends>
+        </My_Nosto>
+    </modules>
+</config>
 ```
 
 The module config file in `app/code/local/My/Nosto/etc/config.xml`
 
 ```xml
-    <?xml version="1.0"?>
-    <config>
-        <modules>
-            <My_Nosto>
-                <version>0.1.0</version>
-            </My_Nosto>
-        </modules>
-        <global>
-            <models>
-                <nosto_tagging>
-                    <rewrite>
-                        <meta_product>My_Nosto_Model_Meta_Product</meta_product>
-                    </rewrite>
-                </nosto_tagging>
-            </models>
-        </global>
-    </config>
+<?xml version="1.0"?>
+<config>
+    <modules>
+        <My_Nosto>
+            <version>0.1.0</version>
+        </My_Nosto>
+    </modules>
+    <global>
+        <models>
+            <nosto_tagging>
+                <rewrite>
+                    <meta_product>My_Nosto_Model_Meta_Product</meta_product>
+                </rewrite>
+            </nosto_tagging>
+        </models>
+    </global>
+</config>
 ```
 
 And the overridden product model file in `app/code/local/My/Nosto/Model/Meta/Product.php`
 
 ```php
-    <?php
-    
+<?php
+
+/**
+ * Overridden product meta data model.
+ * This model is used as the data source when generating the tagging elements
+ * on the product page, and when making server-to-server API calls to Nosto.
+ */
+class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
+{
     /**
-     * Overridden product meta data model.
-     * This model is used as the data source when generating the tagging elements
-     * on the product page, and when making server-to-server API calls to Nosto.
+     * @inheritdoc
      */
-    class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
+    public function loadData(Mage_Catalog_Model_Product $product, Mage_Core_Model_Store $store = null)
     {
-        /**
-         * @inheritdoc
+        parent::loadData($product, $store);
+
+        /*
+         * Here you can modify any product property you need and it will
+         * automatically be used both in the store front tagging and the
+         * server-to-server API calls.
+         *
+         * Note that any new properties will not automatically be used.
+         *
+         * @see https://support.nosto.com/get-started/tagging-product-pages/
          */
-        public function loadData(Mage_Catalog_Model_Product $product, Mage_Core_Model_Store $store = null)
-        {
-            parent::loadData($product, $store);
-    
-            /*
-             * Here you can modify any product property you need and it will
-             * automatically be used both in the store front tagging and the
-             * server-to-server API calls.
-             *
-             * Note that any new properties will not automatically be used.
-             *
-             * @see https://support.nosto.com/get-started/tagging-product-pages/
-             */
 
-            /*
-             * Example 1
-             *
-             * Adding "tag2" and "tag3" properties.
-             *
-             * These properties are used to include more information about the
-             * product that can in turn be used for more granular control in the
-             * product recommendations.
-             *
-             * The format of "tag2" and "tag3" is an array containing string values.
-             *
-             * If you have a custom attribute (string value) stored in the Magento 
-             * product model, it can be added to a tag field like this:
-             *
-             * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
-             * 
-             * Or by fetching the attribute text:
-             * 
-             * $this->_tags['tag2'][] = $product->getAttributeText('my_custom_attribute');
-             * 
-             * If you have values stored in a custom model that are linked to the 
-             * product, you could do something like this:
-             * 
-             * $this->_tags['tag2'] = Mage::getModel('my_extension/model')->getProductAttributes($product);
-             */
-    //        $this->_tags['tag2'] = array('example1', 'example2');
-    //        $this->_tags['tag3'] = array('example3');
+        /*
+         * Example 1
+         *
+         * Adding "tag2" and "tag3" properties.
+         *
+         * These properties are used to include more information about the
+         * product that can in turn be used for more granular control in the
+         * product recommendations.
+         *
+         * The format of "tag2" and "tag3" is an array containing string values.
+         *
+         * If you have a custom attribute (string value) stored in the Magento 
+         * product model, it can be added to a tag field like this:
+         *
+         * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
+         * 
+         * Or by fetching the attribute text:
+         * 
+         * $this->_tags['tag2'][] = $product->getAttributeText('my_custom_attribute');
+         * 
+         * If you have values stored in a custom model that are linked to the 
+         * product, you could do something like this:
+         * 
+         * $this->_tags['tag2'] = Mage::getModel('my_extension/model')->getProductAttributes($product);
+         */
+//        $this->_tags['tag2'] = array('example1', 'example2');
+//        $this->_tags['tag3'] = array('example3');
 
-            // This can be removed when implementing this extension, it's here only to
-            // check that the override works when implemented.
-            $this->_tags['tag3'][] = 'nosto';
+        // This can be removed when implementing this extension, it's here only to
+        // check that the override works when implemented.
+        $this->_tags['tag3'][] = 'nosto';
 
-            /*
-             * Example 2
-             *
-             * Changing the product image URL.
-             *
-             * If you are, for example, using a 3rd party cloud storage for your
-             * product images.
-             *
-             * The url must be absolute and includes the protocol (http or https).
-             */
-    //        $this->_imageUrl = 'http://example.com/p/example.jpg';
-        }
+        /*
+         * Example 2
+         *
+         * Changing the product image URL.
+         *
+         * If you are, for example, using a 3rd party cloud storage for your
+         * product images.
+         *
+         * The url must be absolute and includes the protocol (http or https).
+         */
+//        $this->_imageUrl = 'http://example.com/p/example.jpg';
     }
+}
 ```
 
 After this, you can modify the `Product.php` file according to your needs. Clearing the Magento cache will make the extension work.
