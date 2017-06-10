@@ -51,26 +51,6 @@ If you are synchronising products from your ERP/PIM system, it is necessary that
 
 → Learn more about [Bulk Product Updates](https://github.com/Nosto/nosto-magento/wiki/Bulk-Product-Updates)
 
-
-
-**Do I need to send my entire catalog with every cron update?**
-
-No, if possible, only send the products that have changed.
-
-**How many products can I send in one update?**
-
-You may send as many products as you want so long as the entire payload is under 2MB. We recommend starting off with  a batch sizes of 50 and tweaking as you go along.
-
-**How often should I run the cron?**
-
-Crons should be run as often as you synchronise catalog data. Failure to do so may result in incorrect or invalid products being recommended.
-
-**How should discontinued products be handled?**
-
-In order to flag products as discontinued, you will need to deduce what those products are and sync those. Any product that out-of-stock, discontinued, invisible or unavailable (for whatever reason), will not be recommended by Nosto.
-
-
-
 ## Order Confirmations
 
 Nosto relies on embedded semantic markup on the order-confirmation page to track orders. As a fallback, all orders are also sent to Nosto via an API call.
