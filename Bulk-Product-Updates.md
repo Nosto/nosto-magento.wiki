@@ -103,6 +103,8 @@ $shell = new Mage_Shell_Nosto_Product_Update();
 $shell->run();
 ```
 
+## FAQ
+
 **Do I need to send my entire catalog with every cron update?**
 
 No, if possible, only send the products that have changed.
