@@ -1,5 +1,3 @@
-# Advanced User-Guide
-
 This guide is intended for advanced users and outlines and documents common questions and pain points encountered by large retailers with complex and performance-critical Magento deployments.
 
 ## Images
