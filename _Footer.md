@@ -1,1 +1,1 @@
-If you like hacking on Magento or PHP in general, we'd love to have you aboard. [We're hiring!](https://nosto.simplicant.com/jobs/23246/detail)
+If you like hacking on Magento or PHP in general, we'd love to have you aboard. [Apply now, we're hiring!](https://nosto.simplicant.com/jobs/23246/detail)
