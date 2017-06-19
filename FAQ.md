@@ -115,4 +115,8 @@ For simple and virtual products, we take the product's price as there are no chi
 
 Hidden categories are not tagged in Nosto product tagging. If a hidden category has subcategories the subcategories are omitted as well. 
 
-For example if a product belongs category `Accessories/Women/Sunglasses/Police` and `Sunglasses` is hidden, both `Sunglasses` and `Police` are omitted. Thus, product category in Nosto tagging in this example would be `Accessories/Women`    
+For example, if a product belongs category `Accessories/Women/Sunglasses/Police` and `Sunglasses` is hidden, both `Sunglasses` and `Police` are omitted. Thus, product category in Nosto tagging in this example would be `Accessories/Women`.
+
+## How do I remove the `___store` parameter from the URLs?
+
+In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL configuration](https://github.com/Nosto/nosto-magento/wiki/Configuring#url-configuration) section in our configuration guide..
