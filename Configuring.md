@@ -39,3 +39,9 @@ This option determines the Magento EAV attribute whose value will be used as the
 ![](https://d3dr1ze7164817.cloudfront.net/items/3c2f2k3U1G3o190K4438/Screen%20Shot%202017-02-21%20at%2012.15.18.png?X-CloudApp-Visitor-Id=2709492&v=21c93ea0)
 
 This dropdown will list all the attributes available. Choose the appropriate one and click "Save". You can validate that the change has taken effect by navigating a product page and using the Nosto Debug Tool to check the value of the Brand attribute.
+
+### URL Configuration
+
+This option removes the trailing `___store` parameter from the product URLs. If you have only a single-store view or would like to enable clean URLs, this can be toggled on.
+
+![pasted image at 2017_06_19 12_52 pm 1](https://user-images.githubusercontent.com/327432/27281480-bae4f9c0-54f4-11e7-8143-f20869757b22.png)
