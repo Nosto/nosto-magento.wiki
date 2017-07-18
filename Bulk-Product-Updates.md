@@ -1,7 +1,8 @@
-Bulk product updates can be done by building a custom Magento shell command. Below is an example of a Magento shell command. The following command loads the most recently 100 updated products and bulk updates them to Nosto. 
+Bulk product updates can be done by building a custom Magento shell command. Below is an example of a Magento shell command. The following command loads the most recently 100 updated products and bulk updates them to Nosto.
+
+Please note that in order to use the example implementation below you must have at least 2.10.0 of the Nosto extension installed in your store.
 
 Once placed into the `shell` directory of your Magento installation, the following command invokes the process.
-
 ```
 php -f nostoProductUpdate.php
 ```
