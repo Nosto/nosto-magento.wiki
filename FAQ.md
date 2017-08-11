@@ -119,4 +119,35 @@ For example, if a product belongs category `Accessories/Women/Sunglasses/Police`
 
 ## How do I remove the `___store` parameter from the URLs?
 
-In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL configuration](https://github.com/Nosto/nosto-magento/wiki/Configuring#url-configuration) section in our configuration guide..
+In order to remove the `___store` parameter, you will need to enable clean-urls in the advanced configuration. Please see the [URL configuration](https://github.com/Nosto/nosto-magento/wiki/Configuring#url-configuration) section in our configuration guide.
+
+## Why is the Nosto script not being rendered and how can I fix it?
+
+The Nosto script, the Javascript stub are loaded in the `head` of your theme. It is possible that your theme is missing the default Magento layout handle for the `head`.
+
+You need to edit the base layout definition file for your store's default theme and ensure that the line `<?php echo $this->getChildHtml('head') ?>` is correctly placed somewhere between the HTML `<head>...</head>` tags. Below is an excerpt from the default Magento theme file name `1column.phtml`
+
+```php
+<?php
+/**
+ * Template for Mage_Page_Block_Html
+ */
+?>
+
+<!DOCTYPE html>
+
+<!--[if lt IE 7 ]> <html lang="<?php echo $this->getLang(); ?>" id="top" class="no-js ie6"> <![endif]-->
+<!--[if IE 7 ]>    <html lang="<?php echo $this->getLang(); ?>" id="top" class="no-js ie7"> <![endif]-->
+<!--[if IE 8 ]>    <html lang="<?php echo $this->getLang(); ?>" id="top" class="no-js ie8"> <![endif]-->
+<!--[if IE 9 ]>    <html lang="<?php echo $this->getLang(); ?>" id="top" class="no-js ie9"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--> <html lang="<?php echo $this->getLang(); ?>" id="top" class="no-js"> <!--<![endif]-->
+
+<head>
+<?php echo $this->getChildHtml('head') ?>
+</head>
+<body<?php echo $this->getBodyClass()?' class="'.$this->getBodyClass().'"':'' ?>>
+<?php echo $this->getChildHtml('after_body_start') ?>
+<div class="wrapper">
+```
+
+Attemping to add the script via other methods may result in broken upgrades.
