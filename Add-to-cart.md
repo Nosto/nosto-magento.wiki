@@ -18,7 +18,7 @@ A common way to implement the functionality to add a variation directly to cart 
           #foreach($sku in $product.skus)
             <option value="$!sku.id">
               #foreach($attr in $sku.customFields)
-                  $!attr.key: $!attr.value
+                $!attr.key: $!attr.value
               #end
             </option>
           #end
