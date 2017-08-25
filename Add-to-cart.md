@@ -1,6 +1,10 @@
 ## Adding variations to cart
 
-As of version 3.0.0, it's possible to add variations (SKUs) directly to cart from recommendations. In order to do this, you two arguments must be passed to the `Nosto.addSkuToCart` method.
+As of version 3.0.0, it's possible to add variations (SKUs) directly to cart from recommendations. 
+
+_The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts._
+
+In order to do this, you two arguments must be passed to the `Nosto.addSkuToCart` method.
 
 The first argument is a javascript object containing the id of the configurable product and the variation, and the second one being the element where the product was added to the cart. If configurable product's id is 123 and the id of the variation is 124 the method call in recommendations template would look like this
 
