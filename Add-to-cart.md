@@ -14,13 +14,13 @@ A common way to implement the functionality to add a variation directly to cart 
   <div class="nosto-sku-select-wrapper">
     <label class="nosto-sku-select">
       <select onChange="document.getElementById('selected_sku').value = this.value">
-          <option value="">Choose</option>
+        <option value="">Choose</option>
           #foreach($sku in $product.skus)
-              <option value="$!sku.id">
+            <option value="$!sku.id">
               #foreach($attr in $sku.customFields)
                   $!attr.key: $!attr.value
               #end
-              </option>
+            </option>
           #end
       </select>
     </label>
