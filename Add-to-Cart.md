@@ -1,4 +1,4 @@
-## Adding variations to cart
+## Adding variations to cart ![3.0.0](https://img.shields.io/badge/nosto-3.0.0-red.svg)
 
 As of version 3.0.0, it's possible to add variations (SKUs) directly to cart from recommendations. 
 
