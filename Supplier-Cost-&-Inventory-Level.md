@@ -7,3 +7,10 @@ The supplier-cost and inventory-level of a product are considered sensitive info
 The extension relies on observers to detect changes to the catalog and synchronize it with Nosto. If you are synchronizing products from your ERP/PIM system, observers may not be triggered, and therefore it is necessary that you run a cron to bulk update products to Nosto.
 
 → Learn more about [Bulk Product Updates](https://github.com/Nosto/nosto-magento/wiki/Bulk-Product-Updates)
+
+
+## Enabling / Disabling Inventory-Level Metadata
+
+The inventory-level metadata collection is disabled by default. You can toggle the inventory-level metadata collection by navigating to the configuration page and toggling **Send inventory level to Nosto** under the **Advanced settings** section.
+
+![Inventory-Level Metadata Settings](https://user-images.githubusercontent.com/327432/31169781-780ffbe2-a902-11e7-8c10-763c0c560b48.png)
