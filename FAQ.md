@@ -119,7 +119,7 @@ For example, if a product belongs category `Accessories/Women/Sunglasses/Police`
 
 ## Why do I get this error `Parse error: syntax error, unexpected T_USE, expecting T_FUNCTION`?
 
-Both Nosto's extension and Magento require PHP 5.4+ to work. Our code uses traits whihc are only supported from PHP 5.4 onwards. We recommend you upgrade to PHP 5.4+ in order for the extension to function.
+Both Nosto's extension and Magento require PHP 5.4+ to work. Our code uses traits which are only supported from PHP 5.4 onwards. We recommend you upgrade to PHP 5.4+ in order for the extension to function.
 
 ## How do I remove the `___store` parameter from the URLs?
 
