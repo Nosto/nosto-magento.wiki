@@ -10,6 +10,6 @@ By default, Magento ships with a few canned customer groups as shown below
 
 The customer-group pricing is disabled by default. You can toggle the customer-group pricing tagging by navigating to the configuration page and toggling **Enabled** under the **Price Variation** section.
 
-_Note: You will need to request a full-reindex of your product catalog once you have toggled this feature on or off. You may also need to invalidate your full-page cache (FPC)_
+_Note: You will need to request a full-reindex of your product catalog once you have toggled this feature on or off. You may also need to invalidate your full-page cache (FPC). Please contact support@nosto.com for the reindex request._
 
 <img width="1440" alt="screen shot 2017-10-20 at 9 35 15" src="https://user-images.githubusercontent.com/327432/31808062-47d7a194-b57a-11e7-8cb2-5b3ec46582e9.png">
