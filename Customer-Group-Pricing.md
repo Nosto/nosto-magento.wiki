@@ -18,6 +18,8 @@ _Note: You will need to request a full-reindex of your product catalog once you 
 
 
 
+## Verifying
+
 Once you've enabled the customer-pricing group, you should be able to see the new product metadata collected by Nosto. 
 
 <img width="1440" alt="screen shot 2017-10-20 at 10 26 57" src="https://user-images.githubusercontent.com/327432/31809630-42a24cea-b581-11e7-82d7-815ace2ff86e.png">
