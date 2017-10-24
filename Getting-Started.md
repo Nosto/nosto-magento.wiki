@@ -1,16 +1,16 @@
 Installing Nosto on your Magento site is simple and done by using extension following these steps.
 
-* Download the Nosto Magento extension from Magento Connect.
-* Install the extension using Magento Connect or command line
+* Download the Nosto Magento extension from [Magento Marketplace](https://marketplace.magento.com/nosto-nosto-tagging.html) or [Github Releases](https://github.com/Nosto/nosto-magento/releases/latest).
+* Install the extension using Magento Connect Manager or the command line
 * Flush your Magento cache
-* Connect selected store-views to Nosto which’ll start collecting data from the site
+* Connect selected store-views to Nosto which will start collecting data from the site
 * Enable Nosto features and go live!
 
-Log-in to your Magento Admin and navigate to Magento Connect manager to install Nosto extension. Alternatively, you can install the extension by using the command-line, but in this guide we cover steps how to install Nosto by using tools available in Magento’s web-admin.
+Log-in to your Magento Admin and navigate to Magento Connect manager to install Nosto extension. Alternatively, you can install the extension by using the command-line, but in this guide, we cover steps how to install Nosto by using tools available in Magento’s web-admin.
 
 Download Nosto Magento extension and install it on your Magento by selecting upload and install, which will run the extension package in your Magento setup.
 
-Uploading and installing Nosto extension will not yet enable data exchange process between your site and Nosto and doesn’t enable any of Nosto’s features. Once package has been installed successfully, flush your Magento cache and proceed to the next step and connect store views to Nosto.
+Uploading and installing Nosto extension will not yet enable data exchange process between your site and Nosto and doesn’t enable any of Nosto’s features. Once the package has been installed successfully, flush your Magento cache and proceed to the next step and connect store views to Nosto.
 
 
 ### Creating an account
