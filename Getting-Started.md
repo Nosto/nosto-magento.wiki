@@ -52,7 +52,7 @@ When you’ve successfully connected to your store view to Nosto, you’ll be di
 
 ### Removing Nosto From Magento
 
-#### Disconnecting Nosto from a store-view
+#### Disconnecting a store-view
 
 If you need to remove Nosto from a store-view, navigate to the Nosto tab, choose the desired store-view and then click the **Settings** menu in the extension's admins interface.
 
