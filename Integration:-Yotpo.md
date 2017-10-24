@@ -8,4 +8,6 @@ Once you've installed the Yotpo for Magento extension, you'll need to follow the
 
 You can switch the rating and reviews metadata provider to be Yotpo by navigating to the configuration page and toggling **Ratings source** to **Use Yotpo** under the **Ratings & Reviews** section.
 
+_Note: the **Use Yotpo** option is only visible once Yotpo's extension for Magento is installed._
+
 <img width="1440" alt="screen shot 2017-10-24 at 11 43 29" src="https://user-images.githubusercontent.com/327432/31933016-961ee0c2-b8b0-11e7-880f-04727edc73df.png">
