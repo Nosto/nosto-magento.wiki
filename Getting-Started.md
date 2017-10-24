@@ -25,6 +25,8 @@ Connect a store view by selecting Nosto menu in the top bar. Proceed by selectin
 
 The first view asks for your email address or prompts you to connect to an existing account, in case one has been created to you already by the Nosto team.
 
+<img width="1440" alt="Enter Email Address" src="https://user-images.githubusercontent.com/327432/31928358-8b372594-b8a0-11e7-8dda-22a022bc60c3.png">
+
 Once you’ve added your email address the wizard asks details about your setup.
 
 <img width="1440" alt="Select Account Type" src="https://user-images.githubusercontent.com/327432/31928322-68cf397e-b8a0-11e7-8992-554a81673737.png">
@@ -36,9 +38,9 @@ Once you’ve added your email address the wizard asks details about your setup.
 
 Data Exchange Technical Details
 
-Connecting a store view to Nosto enables the data exchange process, meaning Nosto starts monitoring your site’s traffic, purchases and customer behaviour online. Connecting a store view doesn’t automatically enable any of Nosto’s features or make any visible changes on your site itself. All features are enabled later on from the Nosto admin panel.
+Connecting a store view to Nosto enables the data exchange process, meaning Nosto starts monitoring your site’s traffic, purchases, and customer behavior online. Connecting a store view doesn’t automatically enable any of Nosto’s features or make any visible changes on your site itself. All features are enabled later on from the Nosto admin panel.
 
-When a store view is successfully connected to Nosto, we automatically generate a replica of store view’s product catalogue in our service and keep it up to date. During the first connection, we also import anonymous purchase history of past month. We don’t import personal data of customers who bought from your store when you connect, but only product data or what was sold so that you could start using Nosto features as soon as possible. Technically this is done by processing the order data or in other words by analyzing which products have been commonly bought together.
+When a store view is successfully connected to Nosto, we automatically generate a replica of store view’s product catalog in our service and keep it up to date. During the first connection, we also import anonymous purchase history of past month. We don’t import personal data of customers who bought from your store when you connect, but only product data or what was sold so that you could start using Nosto features as soon as possible. Technically this is done by processing the order data or in other words by analyzing which products have been commonly bought together.
 
 When the connection is successfully established, we start tracking names and email addresses of customers who bought from your store, but you can opt-out from this by re-writing the module’s default functionality. We don’t collect other personal details such as delivery addresses, phone numbers or collect any payment card information, whereas email addresses are only used for Nosto’s email features and only on your store, should you like to utilize Nosto emails later on.
 
