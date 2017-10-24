@@ -45,10 +45,9 @@ On the contrary, data exchange also allows Nosto to deliver the service as other
 
 ### Enabling Nosto Features
 
-When you’ve successfully connected to your store view to Nosto, you’ll be directed to a landing page which directs you to the correct area in the Nosto admin when you want to enable Nosto’s features. Before you actively enable one or more of Nosto’s features, nothing is yet publicly live and shown on your site.
+When you’ve successfully connected to your store view to Nosto, you’ll be directed to a landing page which directs you to the correct area in the Nosto admin when you want to enable Nosto’s features. Nothing on your website is live and visible to customers before you explicitly enable a feature. Click the **Get Started** link next to the desired feature to begin the wizard.
 
-<IMAGE>
-
+<img width="1440" alt="Get Started" src="https://user-images.githubusercontent.com/327432/31928052-543e0450-b89f-11e7-8763-9f1396afb945.png">
 
 ### Removing Nosto From Magento
 
