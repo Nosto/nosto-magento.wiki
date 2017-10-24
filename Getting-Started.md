@@ -27,6 +27,9 @@ The first view asks for your email address or prompts you to connect to an exist
 
 Once you’ve added your email address the wizard asks details about your setup.
 
+<img width="1440" alt="Select Account Type" src="https://user-images.githubusercontent.com/327432/31928322-68cf397e-b8a0-11e7-8992-554a81673737.png">
+
+
 * Select **Set up Nosto to my Store**, if you are installing Nosto on a live production environment and if you don’t already have an existing Nosto account. Please note you need one account for each store-view
 * Select **Test Nosto on my dev/staging store**, if you are installing Nosto on a local development environment or any kind of staging/dev environment. This will open a free test account and connect it to your staging. Note that test accounts can’t be used for production purposes, but your staging account can be cloned as a production account by Nosto’s support. Read more about test and staging setups in the next chapter.
 
