@@ -60,8 +60,8 @@ Under the **Settings** menu, click **Remove Nosto**. This will revoke all authen
 
 _Note: you may need to clear your full-page cache (FPC) in order to completely remove any cached assets and blocks rendered by the extension._
 
-<IMAGE>
+<img width="1440" alt="Disconnecting Nosto from a store-view" src="https://user-images.githubusercontent.com/327432/31927555-503c70fa-b89d-11e7-82de-718f5a48c6fd.png">
 
-#### Removing the Extension
+#### Uninstalling the Extension
 
 Disconnecting Nosto from a store-view simply detached the Nosto account but leaves the extension as-is. If you would like to remove the extension entirely, you will need to use Magento Connect Manager or liaise with your agency.
