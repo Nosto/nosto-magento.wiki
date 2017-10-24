@@ -54,13 +54,14 @@ When you’ve successfully connected to your store view to Nosto, you’ll be di
 
 #### Disconnecting Nosto from a store-view
 
-If you need to re-connect store view to another Nosto account or simply want to disconnect Nosto, click settings menu in the Nosto Magento admin under the correct store view.
+If you need to remove Nosto from a store-view, navigate to the Nosto tab, choose the desired store-view and then click the **Settings** menu in the extension's admins interface.
 
-Under the settings, click remove Nosto. This’ll disable permanently terminate data exchange process from the selected store view until you re-connect the store view again to Nosto. You need to disconnect your account first for example when you need to re-connect another Magento store-view to the same Nosto account.
+Under the **Settings** menu, click **Remove Nosto**. This will revoke all authentication tokens for that store-view and prevent any markup or scripts from being rendered on the frontend. While observers and layout handles are still registered, Nosto ceases to function for that store-view.
+
+_Note: you may need to clear your full-page cache (FPC) in order to completely remove any cached assets and blocks rendered by the extension._
 
 <IMAGE>
 
 #### Removing the Extension
 
-Removing Nosto under Nosto admin will only disable data exchange from selected store view, but won’t remove the Nosto extension itself. If you need or want to remove extension entirely from your Magento instance, follow your IT-procedures or contact your Magento integrator to remove the extension following their practices.
-
+Disconnecting Nosto from a store-view simply detached the Nosto account but leaves the extension as-is. If you would like to remove the extension entirely, you will need to use Magento Connect Manager or liaise with your agency.
