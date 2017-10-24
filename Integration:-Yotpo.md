@@ -3,4 +3,4 @@ Nosto for Magento supports ratings and reviews powered by Yotpo. In order to beg
 
 ## Configuring Yotpo
 
-Once you've set up Yotpo for Magento, you'll need to follow their guide on [setting up rich-snippets in Magento](https://support.yotpo.com/en/article/magento-installing-yotpo)".
+Once you've set up Yotpo for Magento, you'll need to follow their guide on [setting up "rich snippets" in Magento](https://support.yotpo.com/en/article/magento-installing-yotpo).
