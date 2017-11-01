@@ -1,5 +1,7 @@
 Nosto supports tagging the rating and review metadata. The rating value and review count metadata can be used for creating advanced recommendation rules to promote products that are well reviewed.
 
+![2.10.0](https://img.shields.io/badge/nosto-2.10.0-green.svg)
+
 The rating values can also be used to show star-ratings in your recommendation and email templates.
 
 ## Enabling / Disabling Rating-Value & Review-Count Metadata
