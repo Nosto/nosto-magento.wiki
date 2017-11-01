@@ -1,0 +1,13 @@
+Nosto supports tagging a restore-cart link. The restore-cart allows you to append a link your all abandoned-cart emails to allow the customer to restore his shopping cart with a single click.
+
+The restore-cart link works across devices.
+
+## Enabling / Disabling the Restore-Cart Link
+
+The restore-cart link feature cannot be toggled on or off. The feature always attached a restore cart-link to logged-in customers who have items in their shopping cart.
+
+## Verifying
+
+If you have items in your shopping cart and you are logged in, you should be able to see the new restore-cart link collected by Nosto.
+
+<img width="1440" alt="Verifying Restore Cart Link" src="https://user-images.githubusercontent.com/327432/32274617-4562b1c0-bf10-11e7-94f8-c4affa63a977.png">
