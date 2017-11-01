@@ -1,6 +1,6 @@
-## Changing prices for different customer groups ![3.2.0](https://img.shields.io/badge/nosto-3.2.0-green.svg)
-
 Nosto supports pricing for customer-groups. Using the customer-groups feature allows you to change the price and availability of products in recommendations depending upon the customer's group.
+
+![3.2.0](https://img.shields.io/badge/nosto-3.2.0-green.svg)
 
 _Note: At the time of the writing, it isn't possible to use exchange-rates base multi-currency in conjunction with the customer-group pricing. They are mutually exclusive._
 
