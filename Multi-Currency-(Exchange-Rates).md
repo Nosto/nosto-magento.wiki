@@ -1,8 +1,6 @@
-Nosto for Magento natively supports variations. 
+Nosto supports multiple currencies by dynamically converting the catalog prices using your store's exchange rates.
 
 ![2.8.0](https://img.shields.io/badge/nosto-2.8.0-green.svg)
-
-Nosto supports multiple currencies by dynamically converting the catalog prices using your store's exchange rates.
 
 If your store view allows retailers to purchase in multiple currencies, the extension will automatically begin using the exchange rates.
 
