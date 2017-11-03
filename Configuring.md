@@ -1,4 +1,4 @@
-## Nosto account setup
+## Nosto account setup.xx
 
 The extension creates a new menu item to the admin top menu during installation. Note that you may have to clear the cache for the menu item to show up.
 
