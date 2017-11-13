@@ -80,6 +80,49 @@ data.form_key = window.FORM_KEY;
 post(Nosto.settings.urls.createAccount, data, 'POST')
 ```
 
+## How can I uninstall Nosto account if my admin is non-functional due to JS errors?
+
+The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that your admin isn't working due to JS errors, you can use the following script as a temporary workaround to uninstall Nosto account.
+
+Navigate to the Nosto tab in Magento store admin and choose the store-view you want to uninstall Nosto from and paste the script function definition below into your browser's console.
+
+**Please exercise caution when using this script**
+
+```javascript
+function uninstallNosto(url) {
+    var options = {
+        method: "POST",
+        async: false,
+        data: {'form_key' : window.FORM_KEY}
+    };
+    var oReq = new XMLHttpRequest;
+    oReq.open(options.method, decodeURIComponent(url), options.async);
+    oReq.setRequestHeader("X-Requested-With", "XMLHttpRequest");
+    oReq.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+    var queryString = "";
+    for (var key in options.data) {
+        if (options.data.hasOwnProperty(key)) {
+            if (queryString !== "") {
+                queryString += "&"
+            }
+            queryString += encodeURIComponent(key) + "=" + encodeURIComponent(options.data[key])
+        }
+    }
+    oReq.send(queryString);
+    location.reload();
+}
+```
+Once you have defined the above function you need to figure out the URL for uninstalling. The easiest way to do this is 
+by viewing the page source of the Magento's Nosto page and finding string `deleteAccount:`. 
+The uninstall URL is the value of the attribute `deleteAccountUrl` and it should be something like this 
+`https://your-magento-domain/index.php/admin/nosto/removeAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/`. Copy
+this URL and call `unistallNosto` in your browser's console with the URL as a parameter. Example can be found below.
+
+```javascript
+uninstallNosto('https://your-magento-domain/index.php/admin/nosto/removeAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/')
+```
+If the Nosto account doesn't seem to be removed please reload the page.  
+
 ## How does the extension choose the product image?
 
 The extension, by default, uses the "Base Image". You can select a different image version to be used by visiting the advanced configuration of the extension. You can navigate there by choosing "Configuration" from the "System" menu in the menu bar and then choosing "Nosto", under the "Services" section on the left panel. This option is only available on a store-view level.
