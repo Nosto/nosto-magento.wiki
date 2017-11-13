@@ -46,17 +46,19 @@ Use the following SQL to remove all the configuration:
 
 ## How can I create an account if my admin is non-functional due to JS errors?
 
-The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that your admin isn't working due to JS errors, you can use the following script as a temporary workaround. 
+The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that
+your admin isn't working due to JS errors, you can use the following script as a temporary workaround to install
+Nosto account.
 
-Simply replace the email at the end of the script, navigate to the correct store-view in the Magento admin and paste the script into your browser's console.
+Navigate to the Nosto tab in Magento store admin and choose the store-view you want to create Nosto for and paste
+the script function definition below into your browser's console.
 
 **Please exercise caution when using this script**
 
 ```javascript
-function post(path, params, method) {
-    method = method || "post"; // Set method to post by default if not specified.
+function installNosto(path, params) {
     var form = document.createElement("form");
-    form.setAttribute("method", method);
+    form.setAttribute("method", "post");
     form.setAttribute("action", path);
 
     for(var key in params) {
@@ -73,18 +75,31 @@ function post(path, params, method) {
     document.body.appendChild(form);
     form.submit();
 }
-
-data = {};
-data.email = 'test@nosto.com';
-data.form_key = window.FORM_KEY;
-post(Nosto.settings.urls.createAccount, data, 'POST')
 ```
+Once you have defined the above function you need to figure out the URL for creating new Nosto account. The easiest way to do this is
+by viewing the page source of the Magento's Nosto page and finding string `createAccount:`.
+The uninstall URL is the value of the attribute `createAccount` and it should be something like this
+`https://your-magento-domain/index.php/admin/nosto/createAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/`. Copy
+this URL and call `installNosto` in your browser's console with the URL as the first parameter. You also need to define the `form_key` and `email` parameters. Example can be found below.
+
+```javascript
+params = {
+    'email':'your.email@yourdomain.tld',
+    'form_key': window.FORM_KEY
+};
+installNosto('https://your-magento-domain/index.php/admin/nosto/removeAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/', params);
+```
+
+You should see JSON formatted response. Navigate back to the Magento's Nosto settings and reload page is Nosto is not installed.
 
 ## How can I uninstall Nosto account if my admin is non-functional due to JS errors?
 
-The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that your admin isn't working due to JS errors, you can use the following script as a temporary workaround to uninstall Nosto account.
+The Nosto IFrame heavily relies on cross-domain communication using post/receive message handlers. In the event that
+your admin isn't working due to JS errors, you can use the following script as a temporary workaround to uninstall
+Nosto account.
 
-Navigate to the Nosto tab in Magento store admin and choose the store-view you want to uninstall Nosto from and paste the script function definition below into your browser's console.
+Navigate to the Nosto tab in Magento store admin and choose the store-view you want to create Nosto for and paste
+the script function definition below into your browser's console.
 
 **Please exercise caution when using this script**
 
@@ -112,16 +127,17 @@ function uninstallNosto(url) {
     location.reload();
 }
 ```
-Once you have defined the above function you need to figure out the URL for uninstalling. The easiest way to do this is 
-by viewing the page source of the Magento's Nosto page and finding string `deleteAccount:`. 
-The uninstall URL is the value of the attribute `deleteAccountUrl` and it should be something like this 
+Once you have defined the above function you need to figure out the URL for uninstalling Nosto account. The easiest way to do this is
+by viewing the page source of the Magento's Nosto page and finding string `deleteAccount:`.
+The uninstall URL is the value of the attribute `deleteAccount` and it should be something like this
 `https://your-magento-domain/index.php/admin/nosto/removeAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/`. Copy
 this URL and call `unistallNosto` in your browser's console with the URL as a parameter. Example can be found below.
 
 ```javascript
 uninstallNosto('https://your-magento-domain/index.php/admin/nosto/removeAccount/store/1/isAjax/1/key/a241407ffa1aerwe534trtgrbff/')
 ```
-If the Nosto account doesn't seem to be removed please reload the page.  
+
+If the Nosto account doesn't seem to be removed please reload the page.
 
 ## How does the extension choose the product image?
 
