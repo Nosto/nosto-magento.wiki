@@ -1,6 +1,6 @@
 ## Overriding block templates
 
-The block templates includes all the meta-data ("tagging") that is placed in your store, and sent to Nosto while your users are browsing the pages. The tagging is populated automatically, but if you wish to do some customisation it is easy to override these templates. 
+The block templates includes all the meta-data ("tagging") that is placed in your store, and sent to Nosto while your users are browsing the pages. The tagging is populated automatically, but if you wish to do some customisation it is easy to override these templates.
 
 This is done by simply copying the template file into your theme directory and editing it. Magento will know about the overridden file automatically after the cache is cleared.
 
@@ -39,11 +39,35 @@ Moving the topmost recommendation block on the category page to be positioned af
     </nosto_move_category_recommendations>
 ```
 
+### Replacing Magento blocks / recommendations with Nosto recommendations
+
+To replace Magento's product recommendations you must unset the block that outputs Magento recommendations and insert Nosto block as a replacement. If you want to for example replace Magento's "Related products" with Nosto recommendations you must unset `upsell_products` and replace the block with Nosto element block. The XML example can be found below. In the example we are replacing Magento's related products with Nosto slot `nosto-page-product2`.
+
+```xml
+<?xml version="1.0"?>
+<layout version="1.0.0">
+    <catalog_product_view>
+        <reference name="content">
+            <action method="unsetChild"><name>nosto.page.product2</name></action>
+            <reference name="product.info">
+                <action method="unsetChild"><name>related_products</name></action>
+                <block type="nosto_tagging/element" after="-" name="product.info.upsell" as="related_products" template="nostotagging/element.phtml">
+                    <action method="setData">
+                        <name>div_id</name>
+                        <value>nosto-page-product2</value>
+                    </action>
+                </block>
+            </reference>
+        </reference>
+    </catalog_product_view>
+</layout>
+```
+
 ### Removing recommendations
 
 To remove the default recommendation blocks from being rendered by the extension, you can remove them from the layout. This is useful in case you wish to include the recommendations yourself in your theme, but want to keep the rest of the extension functionality.
 
-To remove them from the layout, open the `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, just create it. Then add the following lines inside the `<layout>` section of the file. 
+To remove them from the layout, open the `local.xml` file located in your theme folder under `app/design/frontend/THEME/default/layout/local.xml`. If the file does not exists, just create it. Then add the following lines inside the `<layout>` section of the file.
 
 ```xml
     <default>
@@ -104,7 +128,7 @@ Please note that as of [2.8.0](https://github.com/Nosto/nosto-magento/releases/t
 
 In some cases it makes sense to include script directly instead of using the regular embed script to load Nosto. There might be for example conflicting javascript that prevents Nosto script from loading. In order to use the direct include script you must create a custom template file and change Magento config to use the custom template.
 
-Create file `/app/design/frontend/base/default/template/local/nosto-direct-include.phtml` and copy paste following content into the file. If the local directory doesn't exist, you can simply create it. 
+Create file `/app/design/frontend/base/default/template/local/nosto-direct-include.phtml` and copy paste following content into the file. If the local directory doesn't exist, you can simply create it.
 
 ```php
 <?php
@@ -152,7 +176,7 @@ After you have done the changes described above clear you cache and verify that 
 
 ### Disabling the customer tagging
 
-Create file `/app/design/frontend/base/default/template/local/empty-customer.phtml` and copy paste following content into the file. If the directory `local` doesn't exist, you can simply create it. 
+Create file `/app/design/frontend/base/default/template/local/empty-customer.phtml` and copy paste following content into the file. If the directory `local` doesn't exist, you can simply create it.
 
 ```php
 <?php
