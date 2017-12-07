@@ -39,7 +39,7 @@ Moving the topmost recommendation block on the category page to be positioned af
     </nosto_move_category_recommendations>
 ```
 
-### Replacing Magento blocks / recommendations with Nosto recommendations
+### Replacing Magento's product recommendations with Nosto recommendations
 
 To replace Magento's product recommendations you must unset the block that outputs Magento recommendations and insert Nosto block as a replacement. If you want to for example replace Magento's "Related products" with Nosto recommendations you must unset `upsell_products` and replace the block with Nosto element block. The XML example can be found below. In the example we are replacing Magento's related products with Nosto slot `nosto-page-product2`.
 
