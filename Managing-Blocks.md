@@ -48,9 +48,13 @@ To replace Magento's product recommendations you must unset the block that outpu
 <layout version="1.0.0">
     <catalog_product_view>
         <reference name="content">
-            <action method="unsetChild"><name>nosto.page.product2</name></action>
+            <action method="unsetChild">
+                <name>nosto.page.product2</name>
+            </action>
             <reference name="product.info">
-                <action method="unsetChild"><name>related_products</name></action>
+                <action method="unsetChild">
+                    <name>related_products</name>
+                </action>
                 <block type="nosto_tagging/element" after="-" name="product.info.upsell" as="related_products" template="nostotagging/element.phtml">
                     <action method="setData">
                         <name>div_id</name>
