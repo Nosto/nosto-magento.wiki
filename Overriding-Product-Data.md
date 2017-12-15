@@ -2,6 +2,8 @@ You can extend the functionality of the extension and modify what data is sent t
 
 You must create a small Magento exension for extending or altering the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
 
+Please note that as of extension version > 3.0.0 you must use getters and setters to populate and access Nosto product object attributes.
+
 The main module file in `app/etc/modules/My_Nosto.xml`
 
 ```xml
@@ -79,28 +81,26 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
          * product that can in turn be used for more granular control in the
          * product recommendations.
          *
-         * The format of "tag2" and "tag3" is an array containing string values.
-         *
-         * If you have a custom attribute (string value) stored in the Magento 
+         * If you have a custom attribute (string value) stored in the Magento
          * product model, it can be added to a tag field like this:
          *
-         * $this->_tags['tag2'][] = $product->getData('my_custom_attribute');
-         * 
+         * $this->addTag2($product->getData('my_custom_attribute'));
+         *
          * Or by fetching the attribute text:
-         * 
-         * $this->_tags['tag2'][] = $product->getAttributeText('my_custom_attribute');
-         * 
-         * If you have values stored in a custom model that are linked to the 
+         *
+         * $this->addTag2($product->getAttributeText('my_custom_attribute'));
+         *
+         * If you have values stored in a custom model that are linked to the
          * product, you could do something like this:
-         * 
-         * $this->_tags['tag2'] = Mage::getModel('my_extension/model')->getProductAttributes($product);
+         *
+         * $this->addTag2(Mage::getModel('my_extension/model')->getProductAttributes($product));
          */
-//        $this->_tags['tag2'] = array('example1', 'example2');
-//        $this->_tags['tag3'] = array('example3');
+//        $this->setTag2(['example1', 'example2']);
+//        $this->setTag3(['example3']);
 
         // This can be removed when implementing this extension, it's here only to
         // check that the override works when implemented.
-        $this->_tags['tag3'][] = 'nosto';
+        $this->addTag3('nosto');
 
         /*
          * Example 2
@@ -112,7 +112,7 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
          *
          * The url must be absolute and includes the protocol (http or https).
          */
-//        $this->_imageUrl = 'http://example.com/p/example.jpg';
+//        $this->setImageUrl('http://example.com/p/example.jpg');
     }
 }
 ```
