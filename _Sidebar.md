@@ -11,6 +11,7 @@
   * [Supplier Cost & Inventory Level](https://github.com/Nosto/nosto-magento/wiki/Supplier-Cost-&-Inventory-Level)
   * [Restore Cart Link](https://github.com/Nosto/nosto-magento/wiki/Restore-Cart-Link)
   * [Ratings & Reviews](https://github.com/Nosto/nosto-magento/wiki/Ratings-&-Reviews)
+  * [Multi Currency (Exchange Rates)](https://github.com/Nosto/nosto-magento/wiki/Multi-Currency-(Exchange-Rates))
 * Integrations
   * [Yotpo](https://github.com/Nosto/nosto-magento/wiki/Integration:-Yotpo)
   * [Klarna](https://github.com/Nosto/nosto-magento/wiki/Integration:-Klarna)
