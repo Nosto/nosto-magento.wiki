@@ -1,4 +1,4 @@
-* Getting Started
+* [Getting Started](https://github.com/Nosto/nosto-magento/wiki/Getting-Started)
 * [Configuring](https://github.com/Nosto/nosto-magento/wiki/Configuring)
 * Guides
   * [Managing Blocks](https://github.com/Nosto/nosto-magento/wiki/Managing-Blocks)
