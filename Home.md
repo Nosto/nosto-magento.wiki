@@ -1,75 +1,58 @@
-The preferred way of installing the extension is through the Magento Connect Manager. It can, however, also be installed as a local extension package or directly from the GitHub repository if needed.
+# Personalization for Magento
 
-For development purposes it is recommended to use the repository approach, as you can then easily keep track of any changes while having the extension installed in Magento.
+Increase your conversion rate and average order value by delivering your
+customers personalized product recommendations throughout their shopping
+journey.
 
-## Magento Connect
+Nosto allows you to deliver every customer a personalized shopping experience
+through recommendations based on their unique user behavior - increasing
+conversion, average order value and customer retention as a result.
 
-The preferred way of installing the extension is through Magento Connect.
+[http://nosto.com](http://nosto.com/)
 
-* Open the Magento Connect Manager from your Magento backend, and click the connect link under the "Install New Extensions" section
-* Search for the Nosto extension to find the Nosto extension page
-* Click the "Install Now" button and copy the install link
-* Go back to your Magento installation and paste the link into the text field under the "Install New Extensions" section and click "install"
-* Wait for the the installation to finish and go back to the Magento admin
+## Getting started
 
-## Local
+### How it works
 
-The extension can also be installed as a local package by uploading the extension package archive manually in the Magento Connect Manager, or by unpacking it directly into the Magento installation directory which will place the files and folders in the correct places.
+The extension automatically adds product recommendation elements to the store
+when installed. Basically, empty "div" placeholder elements. These elements will
+appear on the home page, product pages, category pages, search result pages and
+the shopping cart page. These elements are automatically populated with product
+recommendations from your store.
 
-The extension package archive can be obtained from the projects [releases](https://github.com/Nosto/nosto-magento-extension/releases) page on GitHub.
+This is possible by mining data from the store when the user visits the pages.
+For example, when the user is browsing a product page, the product information
+is asynchronously sent to Nosto, that in turn delivers product recommendations
+based on that product to the store and displays them to the user.
 
-Note: do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
+The more users that are visiting the site, and the more page views they create,
+the better and more accurate the recommendations become.
 
-## Modman
+In addition to the recommendation elements and the real time data gathering, the
+extension also includes some behind the scenes features for keeping the product
+information up to date and keeping track of orders in the store.
 
-For development purposes, the plugin can be installed directly from the GitHub repository by cloning the project and using Modman. 
+Every time a product is updated in the store, e.g. the price is changed, the
+information is sent to Nosto over an API. This will sync the data across all
+the users visiting the store that will see up to date recommendations.
 
-1. Prior to proceeding, Magento must be configured to allow-symlinks. Symlinks can be enabled by navigating to System >> Configuration >> Developer and choosing "Allow Symlinks".
+All orders that are placed in the store are also sent to Nosto. This is done to
+keep track of the orders that were a direct result of the product
+recommendations, i.e. when a user clicks a product in the recommendation,
+adds it to the shopping cart and places the order.
 
-![allow-symlinks](https://cloud.githubusercontent.com/assets/327432/26669954/78bdf898-46b8-11e7-802f-f5563f6118e7.png)
+Nosto also keeps track of the order statuses, i.e. when an order is changed to
+"payed" or "canceled" the order is updated over an API.
 
-2. Navigate to the Magento directory and initialize Modman. If you are already using Modman, you may omit this step.
+All you need to take Nosto into use in your store, is to install the extension
+and create a Nosto account for your store. This is as easy as clicking a button,
+so read on.
 
-```
-modman init
-```
 
-3. Once Modman is initialized, a `.modman` directory will be created. This is where all Modman managed extensions reside. Proceed to checking out the repository by running
+## License
 
-```
-modman clone git@github.com:Nosto/nosto-magento.git
-```
+Open Software License ("OSL") v3.0
 
-_You will see some errors about dependencies. Those dependencies will be fixed in the next steps._
+## Dependencies
 
-4. The repository will checked out in a sub-directory of the `.modman` folder. Navigate to the `nosto-magento` directory.
-
-```
-cd .modman/nosto-magento
-```
-
-5. Nosto for Magento uses Composer managed project. For the extension to work, it's dependencies needs to be installed by using Composer.
-
-```
-composer install
-```
-
-6. Once the dependencies are installed, the autoloader must be dumped. An explanation of autoloader dumping is outside the scope of this article.
-
-```
-composer dump-autoload --optimize
-```
-
-7. Once the autoloader has been dumped, the `lib` directory must be generated. This is done by using Pearify. A scrolling wall of text will ensue and a `lib` directory will be generated. 
-
-```
-./vendor/bin/pearify process .
-```
-
-8. The final step is to fix the Modman symlinks. Navigate back your Magento installation root directory begin the repair process by invoking:
-
-```
-modman repair
-```
-
-That's it! You should now have Nosto extension installed into your Magento. The sources and the repo are located under `.modman/nosto-magento` and you can use it as any other git repository.
+* Magento Community Edition v1.6.x.x - v1.9.x.x
