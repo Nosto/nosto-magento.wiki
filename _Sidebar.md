@@ -5,6 +5,7 @@
   * [Managing Blocks](https://github.com/Nosto/nosto-magento/wiki/Managing-Blocks)
   * [Overriding Product Data](https://github.com/Nosto/nosto-magento/wiki/Overriding-Product-Data)
 * Features
+  * Variations (Configurable Products)
   * [Add to Cart](sto/nosto-magento/wiki/Add-to-Cart)
   * [Bulk Product Updates](https://github.com/Nosto/nosto-magento/wiki/Bulk-Product-Updates)
   * [Customer Group Pricing](https://github.com/Nosto/nosto-magento/wiki/Customer-Group-Pricing)
