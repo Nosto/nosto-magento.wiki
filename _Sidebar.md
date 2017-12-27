@@ -6,7 +6,7 @@
   * [Overriding Product Data](Overriding-Product-Data)
 * Features
   * Variations (Configurable Products)
-  * [Add to Cart](sto/nosto-magento/wiki/Add-to-Cart)
+  * [Add to Cart](Add-to-Cart)
   * [Bulk Product Updates](Bulk-Product-Updates)
   * [Customer Group Pricing](Customer-Group-Pricing)
   * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
