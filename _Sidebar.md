@@ -16,7 +16,7 @@
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 * Integrations
-  * [Setting up Yotpo](Integration:-Yotpo)
-  * [Setting up Yotpo](Integration:-Yotpo)
+[Setting up Yotpo](s)
+  * [Ratings & Reviews](Ratings-&-Reviews)
   * [Setting up Klarna](Integration:-Klarna)
 * [FAQ](FAQ)
