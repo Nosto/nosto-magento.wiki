@@ -2,7 +2,7 @@ The preferred way of installing the extension is through the Magento Connect Man
 
 For development purposes it is recommended to use the repository approach, as you can then easily keep track of any changes while having the extension installed in Magento.
 
-## Magento Connect
+## Installing via Magento Connect
 
 The preferred way of installing the extension is through Magento Connect.
 
@@ -12,7 +12,7 @@ The preferred way of installing the extension is through Magento Connect.
 * Go back to your Magento installation and paste the link into the text field under the "Install New Extensions" section and click "install"
 * Wait for the the installation to finish and go back to the Magento admin
 
-## Local
+## Installing via a direct download (TGZ)
 
 The extension can also be installed as a local package by uploading the extension package archive manually in the Magento Connect Manager, or by unpacking it directly into the Magento installation directory which will place the files and folders in the correct places.
 
@@ -20,7 +20,7 @@ The extension package archive can be obtained from the projects [releases](https
 
 Note: do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
 
-## Modman
+## Installing via Modman
 
 For development purposes, the plugin can be installed directly from the GitHub repository by cloning the project and using Modman. 
 
