@@ -8,7 +8,7 @@ The most common use case for customer-groups is for selling to other businesses.
 
 By default, Magento ships with a few canned customer groups as shown below
 
-<img width="1435" alt="screen shot 2017-10-20 at 9 38 03" src="https://user-images.githubusercontent.com/327432/31808213-d358ee30-b57a-11e7-8995-9820be4dd9ba.png">
+![](https://user-images.githubusercontent.com/327432/31808213-d358ee30-b57a-11e7-8995-9820be4dd9ba.png)
 
 ## Enabling / Disabling Customer-Group Pricing
 
@@ -16,12 +16,10 @@ The customer-group pricing is disabled by default. You can toggle the customer-g
 
 _Note: You will need to request a full-reindex of your product catalog once you have toggled this feature on or off. You may also need to invalidate your full-page cache (FPC). Please contact support@nosto.com for the reindex request._
 
-<img width="1440" alt="screen shot 2017-10-20 at 9 35 15" src="https://user-images.githubusercontent.com/327432/31808062-47d7a194-b57a-11e7-8cb2-5b3ec46582e9.png">
-
-
+![](https://user-images.githubusercontent.com/327432/31808062-47d7a194-b57a-11e7-8cb2-5b3ec46582e9.png)
 
 ## Verifying
 
 Once you've enabled the customer-pricing group, you should be able to see the new product metadata collected by Nosto. 
 
-<img width="1440" alt="Verifying Customer Pricing Group Tagging" src="https://user-images.githubusercontent.com/327432/31809630-42a24cea-b581-11e7-82d7-815ace2ff86e.png">
+![](https://user-images.githubusercontent.com/327432/31809630-42a24cea-b581-11e7-82d7-815ace2ff86e.png)
