@@ -2,8 +2,10 @@
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
+  * [Advanced User Guide](Advanced-User-Guide)
   * [Managing Blocks](Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Developing & Contributing](Developing)
 * Features
   * Variations (Configurable Products)
   * [Add to Cart](Add-to-Cart)
@@ -14,8 +16,6 @@
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 * Integrations
-  * [Yotpo](Integration:-Yotpo)
-  * [Klarna](Integration:-Klarna)
+  * [Setting up Yotpo](Integration:-Yotpo)
+  * [Setting up Klarna](Integration:-Klarna)
 * [FAQ](FAQ)
-* [Advanced User Guide](Advanced-User-Guide)
-* [Developing & Contributing](Developing)
