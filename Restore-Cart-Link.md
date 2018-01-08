@@ -12,4 +12,4 @@ The restore-cart link feature cannot be toggled on or off. The feature always at
 
 If you have items in your shopping cart and you are logged in, you should be able to see the new restore-cart link collected by Nosto.
 
-[Restore Cart Link](https://user-images.githubusercontent.com/327432/32274617-4562b1c0-bf10-11e7-94f8-c4affa63a977.png)
+![Restore Cart Link](https://user-images.githubusercontent.com/327432/32274617-4562b1c0-bf10-11e7-94f8-c4affa63a977.png)
