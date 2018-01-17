@@ -214,3 +214,12 @@ You need to edit the base layout definition file for your store's default theme 
 ```
 
 Attemping to add the script via other methods may result in broken upgrades.
+
+
+## Why do I get errors such as `'Nosto_Request_Http_HttpRequest' not found` after installing or upgrading?
+
+This is probably due to a bad installation procedure. If you have downloaded the `.tgz` file, unpacked it and copied the contents to the `app/code/community/Nosto` directory, you've probably forgotten to update the `lib/Nosto` directory. 
+
+Nosto places files under both the `app` the `lib` directory and you must remember to update all Nosto files in both directories.
+
+We recommend you remove the `app/code/community/Nosto` and the `lib/Nosto` directory and install again.
