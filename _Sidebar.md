@@ -5,7 +5,9 @@
   * [Advanced User Guide](Advanced-User-Guide)
   * [Managing Blocks](Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
+* Prevent-indexing-certain-products
 * Features
   * Variations (Configurable Products)
   * [Add to Cart](Add-to-Cart)
