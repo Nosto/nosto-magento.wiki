@@ -123,7 +123,7 @@ After this, you can modify the `Product.php` file according to your needs. Clear
 
 Once you have extended the product model and overridden whatever fields you may need, you should verify that it in fact working as expected.
 
-A simple way to verify that the changes are working, would be to view any product page in the Nosto debug-mode. The debug-mode can be enabled by adding the query parameter `nostodebug=true` to the end of any product-page URL. This will cause a helpful debug toolbar to appear where you can view the product data on the page. For more information on the debug-toolbar, please refer to this guide titled [Nosto Debug Toolbar](https://support.nosto.com/get-started/nosto-debug-toolbar/) in our Support Center.
+A simple way to verify that the changes are working, would be to view any product page in the Nosto debug-mode. The debug-mode can be enabled by adding the query parameter `nostodebug=true` to the end of any product-page URL. This will cause a helpful debug toolbar to appear where you can view the product data on the page. For more information on the debug-toolbar, please refer to this guide titled [Nosto Debug Toolbar](https://help.nosto.com/get-started/guides/debug-toolbar) in our Support Center.
 
 If you were to extend the product model using the example given above, you would see that the "Tags" field in the debug-toolbar will read "nosto".
 
