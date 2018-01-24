@@ -1,0 +1,19 @@
+Nosto for Magento adds a customer indexer to the existing Magento indexer.
+
+![3.5.0](https://img.shields.io/badge/nosto-3.5.0-green.svg)
+
+The indexer can be used drastically improve the performance of synchronizing the product catalog with Nosto. The indexer can be found by navigating to the **Index Management** view in the Magento settings.
+
+![](https://user-images.githubusercontent.com/327432/35354334-613df920-0152-11e8-9348-6d8703d2ad4d.png)
+
+## Indexing Mode: Update On Save
+
+We recommend you keep your indexer mode to be "Update on Save" and this is the default mode.
+
+When the indexer is run in this mode, all product updates are instantaneously sent to Nosto. In the event that there is a noticeable performance impact, switch your indexer to the other mode.
+
+## Indexing Mode: Update By Schedule
+
+If you have a large product catalog or a high-traffic site, we recommend you switch the indexer mode to be "Update by Schedule".
+
+When the indexer is run in this mode, all product updates are not instantaneously sent to Nosto, but instead deferred until the next cron execution.
