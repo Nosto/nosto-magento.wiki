@@ -10,6 +10,7 @@
 * Features
   * Variations (Configurable Products)
   * [Add to Cart](Add-to-Cart)
+  * [Indexer](Indexer)
   * [Bulk Product Updates](Bulk-Product-Updates)
   * [Customer Group Pricing](Customer-Group-Pricing)
   * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
