@@ -113,6 +113,8 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
          * The url must be absolute and includes the protocol (http or https).
          */
 //        $this->setImageUrl('http://example.com/p/example.jpg');
+
+         return true;
     }
 }
 ```
