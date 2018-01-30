@@ -213,7 +213,7 @@ You need to edit the base layout definition file for your store's default theme 
 <div class="wrapper">
 ```
 
-Attemping to add the script via other methods may result in broken upgrades.
+Attempting to add the script via other methods may result in broken upgrades.
 
 
 ## Why do I get errors such as `'Nosto_Request_Http_HttpRequest' not found` after installing or upgrading?
@@ -223,3 +223,10 @@ This is probably due to a bad installation procedure. If you have downloaded the
 Nosto places files under both the `app` the `lib` directory and you must remember to update all Nosto files in both directories.
 
 We recommend you remove the `app/code/community/Nosto` and the `lib/Nosto` directory and install again.
+
+
+## Why do I get errors such as `Base table or view not found: 1146 Table 'nosto_tagging_customer' doesn't exist`?
+
+If you did an upgrade or installed Nosto by simply unpacking the files into the Magento directory, then it is possible that Magento did not run the upgrade scripts that create the necessary database tables and views.
+
+We recommend you remove the `app/code/community/Nosto` and the `lib/Nosto` directory and install again using a command-line installer or Magento Connect Manager.
