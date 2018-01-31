@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
+  * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Advanced User Guide](Advanced-User-Guide)
   * [Managing Blocks](Managing-Blocks)
   * [Overriding Product Data](Overriding-Product-Data)
