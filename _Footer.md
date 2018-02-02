@@ -1,0 +1,1 @@
+![Magento - Year in Review 2017](http://pages.nosto.com/rs/339-ZHG-780/images/SIGNATURE_Magento.png)
