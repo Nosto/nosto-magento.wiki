@@ -10,7 +10,7 @@ All images are thumbnailed into flattened JPEG images.
 
 As Nosto thumbnails all images into JPEGs, the alpha-channel (transparency) - as found on PNG images - are discarded. No PNG support exists on our roadmap. If it is necessary that the recommendations use an alternate version, you will need to customise our extension.
 
-→ Learn more about [Overriding Product Data](https://github.com/Nosto/nosto-magento/wiki/Bulk-Product-Updates)
+→ Learn more about [Overriding Product Data](https://github.com/Nosto/nosto-magento/wiki/Overriding-Product-Data)
 
 ## Multi-Currency
 
