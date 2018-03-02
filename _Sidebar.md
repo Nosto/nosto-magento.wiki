@@ -9,7 +9,7 @@
   * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
 * Features
-  * Variations (Configurable Products)
+  * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
   * [Indexer](Indexer)
   * [Bulk Product Updates](Bulk-Product-Updates)
