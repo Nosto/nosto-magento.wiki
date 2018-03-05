@@ -16,19 +16,19 @@ The preferred way of installing the extension is through Magento Connect.
 
 The extension package archive can be obtained from the projects [releases](https://github.com/Nosto/nosto-magento-extension/releases) page on GitHub.
 
-### By uploading the package
+> **Note:** do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
+
+### Using Magento Connect Manager
 
 The extension can also be installed as a local package by uploading the extension package archive manually in the Magento Connect Manager.
 
-### By the `mage` command-line tool
+### Using the command-line (CLI)
 
 Once you have downloaded the TGZ file, use the `mage` CLI to install the package:
 
 ```
 ./mage install-file Nosto_Tagging-x.x.x.tgz
 ```
-
-> **Note:** do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
 
 ## Installing via Modman
 
