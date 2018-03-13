@@ -231,7 +231,7 @@ If you did an upgrade or installed Nosto by simply unpacking the files into the 
 
 We recommend you remove the `app/code/community/Nosto` and the `lib/Nosto` directory and install again using a command-line installer or Magento Connect Manager.
 
-## Why is incomplete / cancelled orders attributed to Nosto
+## Why is incomplete / cancelled order attributed to Nosto
 
 Nosto's Magento extension send information about an order to Nosto via tagging and via API. Order is sent over the API to Nosto whenever an order (`Mage_Sales_Model_Order`) is saved in Magento. The definition of the observer can be [from here](https://github.com/Nosto/nosto-magento/blob/master/app/code/community/Nosto/Tagging/etc/config.xml#L126-L134). This means that order data gets sent to Nosto when the order is created or updated regardless of the status of the order. Nosto has pre-defined set of order statuses that are automatically ignored (cancelled, rejected, etc.). If the initial order status or order updates sent within 30 minutes of the purchase don't have status that is considered ignored the orders will be treated as valid in Nosto.
 
