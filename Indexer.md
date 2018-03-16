@@ -17,3 +17,9 @@ When the indexer is run in this mode, all product updates are instantaneously se
 If you have a large product catalog or a high-traffic site, we recommend you switch the indexer mode to be "Update by Schedule".
 
 When the indexer is run in this mode, all product updates are not instantaneously sent to Nosto, but instead deferred until the next cron execution.
+
+## Running indexer manually
+
+You can run full reindexing of Nosto product by using Magento's build in cli indexer (`./shell/indexer.php`). Simply run `php ./shell/indexer.php --reindex nosto_indexer`.
+
+If you update your store product periodically (from some ERP system for example) it's a good idea to run the indexer manually after the product update. Also, if you use lot of catalog price rules and your product catalog is large you should run Nosto indexer periodically.   
