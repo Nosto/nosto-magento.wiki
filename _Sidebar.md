@@ -18,6 +18,7 @@
   * [Restore Cart Link](Restore-Cart-Link)
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
+  * [Automatic Catalog Price Rule Update](Automatic-Catalog-Price-Rule-Update) 
 * Integrations
   * [Using Yotpo](../Integration:-Yotpo)
   * [Using Klarna](../Integration:-Klarna)
