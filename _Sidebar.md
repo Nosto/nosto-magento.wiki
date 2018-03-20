@@ -21,5 +21,5 @@
   * [Automatic Catalog Price Rule Update](Automatic-Catalog-Price-Rule-Update) 
 * Integrations
   * [Using Yotpo](../Integration:-Yotpo)
-  * [Using Klarna](Integration:-Yotpo)
+  * [Using Klarna](./Integration:-Yotpo)
 * [FAQ](FAQ)
