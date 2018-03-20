@@ -20,6 +20,6 @@
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
   * [Automatic Catalog Price Rule Update](Automatic-Catalog-Price-Rule-Update) 
 * Integrations
-  * [Using Yotpo](../Integration:-Yotpo)
-  * [Using Klarna](./Integration:-Yotpo)
+  * [Using Yotpo](Using-Yotpo)
+  * [Using Klarna](Using-Klarna)
 * [FAQ](FAQ)
