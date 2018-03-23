@@ -51,5 +51,4 @@ class My_Nosto_Model_Item extends Nosto_Tagging_Model_Meta_Order_Item_Simple
         $this->setName('CUSTOMIZED - ' . $this->getName());
     }
 }
-
 ```
