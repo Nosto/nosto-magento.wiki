@@ -1,25 +1,6 @@
-You can extend the functionality of the extension and modify what data is sent to Nosto.
-
-You must create a small Magento exension for extending or altering the product data that is sent to Nosto. This way, you can override the product model the extension uses as data source for both the tagging in the store front and the API calls. The extension requires only 3 files to work:
+You can override the product model Nosto extension uses as data source for both the tagging in the store front and the API calls. Please [read here the basics how alter the functionalities of Nosto extension](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities. 
 
 Please note that as of extension version > 3.0.0 you must use getters and setters to populate and access Nosto product object attributes.
-
-The main module file in `app/etc/modules/My_Nosto.xml`
-
-```xml
-<?xml version="1.0"?>
-<config>
-    <modules>
-        <My_Nosto>
-            <active>true</active>
-            <codePool>local</codePool>
-            <depends>
-                <Nosto_Tagging/>
-            </depends>
-        </My_Nosto>
-    </modules>
-</config>
-```
 
 The module config file in `app/code/local/My/Nosto/etc/config.xml`
 
