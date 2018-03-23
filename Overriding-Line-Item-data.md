@@ -1,0 +1,55 @@
+By default you do not need to make changes to the line item handling. Nosto's extension handles orders and line items correctly with the default checkout process. However if you need to for example alter the product data for simple products you can do it by overriding class `Nosto_Tagging_Model_Meta_Order_Item_Simple`).
+
+Please [read here the basics how alter the functionalities of Nosto extension](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities. 
+
+The module config file in `app/code/local/My/Nosto/etc/config.xml`
+
+```xml
+<?xml version="1.0"?>
+<!-- app/code/local/My/Nosto/etc/config.xml -->
+<config>
+    <modules>
+        <My_Nosto>
+            <version>0.1.0</version>
+        </My_Nosto>
+    </modules>
+    <global>
+        <models>
+            <nosto_tagging>
+                <rewrite>
+                    <meta_order_item_simple>My_Nosto_Model_Item</meta_order_item_simple>
+                </rewrite>
+            </nosto_tagging>
+        </models>
+    </global>
+</config>
+```
+
+And the overridden line item model file in `app/code/local/My/Nosto/Model/Item.php`
+
+```php
+<?php
+// app/code/local/My/Nosto/Model/Item.php
+/**
+ * Overridden order item model.
+ * IMPORTANT! This cannot be used as is. You need to figure out the correct way
+ * to use this class.
+ *
+ * This class is for demonstration purposes only!
+ *
+ */
+class My_Nosto_Model_Item extends Nosto_Tagging_Model_Meta_Order_Item_Simple
+{
+
+    /**
+     * Customized load data
+     * @return boolean
+     */
+    public function loadData(Mage_Sales_Model_Order_Item $item, $currencyCode)
+    {
+        parent::loadData($item, $currencyCode);
+        $this->setName('CUSTOMIZED - ' . $this->getName());
+    }
+}
+
+```
