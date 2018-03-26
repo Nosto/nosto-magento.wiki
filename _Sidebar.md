@@ -5,7 +5,9 @@
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Advanced User Guide](Advanced-User-Guide)
   * [Managing Blocks](Managing-Blocks)
+  * [Overriding Nosto functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Overriding Line Item Data](Overriding-Line-Item-data) 
   * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
 * Features
