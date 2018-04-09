@@ -36,7 +36,7 @@ The module config file in `app/code/local/My/Nosto/etc/config.xml`
             <nosto_tagging>
                 <rewrite>
                     <meta_product>My_Nosto_Model_Meta_Product</meta_product>
-                    <meta_order>My_Nosto_Model_Meta_Order</meta_product>
+                    <meta_order>My_Nosto_Model_Meta_Order</meta_order>
                 </rewrite>
             </nosto_tagging>
         </models>
