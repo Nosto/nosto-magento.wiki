@@ -45,3 +45,28 @@ This dropdown will list all the attributes available. Choose the appropriate one
 This option removes the trailing `___store` parameter from the product URLs. If you have only a single-store view or would like to enable clean URLs, this can be toggled on.
 
 ![pasted image at 2017_06_19 12_52 pm 1](https://user-images.githubusercontent.com/327432/27281480-bae4f9c0-54f4-11e7-8143-f20869757b22.png)
+
+
+### advanced-settings
+![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
+
+### rating-and-reviews
+![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
+
+### scheduled-currency-rate-update
+![screen shot 2018-04-06 at 15 40 58](https://user-images.githubusercontent.com/2778820/38488306-c1a52fd0-3beb-11e8-8cd9-ca55c1251285.png)
+
+### price-variation
+![screen shot 2018-04-06 at 15 41 11](https://user-images.githubusercontent.com/2778820/38488307-c1c4b760-3beb-11e8-9b13-33e26c9b197b.png)
+
+### multi-currency
+![screen shot 2018-04-06 at 15 41 18](https://user-images.githubusercontent.com/2778820/38488308-c1e573d8-3beb-11e8-96c6-c8d1cde89934.png)
+
+### optional-attributes
+![screen shot 2018-04-06 at 15 41 27](https://user-images.githubusercontent.com/2778820/38488310-c20536f0-3beb-11e8-9d4c-fec5e23b762a.png)
+
+### attributes-to-tags
+![screen shot 2018-04-06 at 15 41 43](https://user-images.githubusercontent.com/2778820/38488311-c2225276-3beb-11e8-8b0e-3eb6b5143b36.png)
+
+### currency-formats
+![screen shot 2018-04-06 at 15 41 59](https://user-images.githubusercontent.com/2778820/38488312-c23f9516-3beb-11e8-9e80-3d91b9711c18.png)
