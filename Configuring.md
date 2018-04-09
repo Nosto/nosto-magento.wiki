@@ -70,3 +70,7 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ### currency-formats
 ![screen shot 2018-04-06 at 15 41 59](https://user-images.githubusercontent.com/2778820/38488312-c23f9516-3beb-11e8-9e80-3d91b9711c18.png)
+
+# updated-first-steps
+![screen shot 2018-04-09 at 13 47 12](https://user-images.githubusercontent.com/2778820/38494117-5de7fdf8-3bfd-11e8-86b2-45e10a0cf806.png)
+![screen shot 2018-04-09 at 13 52 28](https://user-images.githubusercontent.com/2778820/38494118-5e042172-3bfd-11e8-980e-a1f5b65d40a6.png)
