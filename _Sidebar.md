@@ -10,6 +10,7 @@
   * [Overriding Line Item Data](Overriding-Line-Item-data) 
   * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
+  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
