@@ -20,9 +20,13 @@ When the indexer is run in this mode, all product updates are not instantaneousl
 
 ## Running indexer manually
 
-You can run full reindexing of Nosto product by using Magento's build in cli indexer (`./shell/indexer.php`). Simply run `php ./shell/indexer.php --reindex nosto_indexer`.
+You can run a full reindex of the product catalog by using Magento's built-in CLI indexer. To reindex all products, run:
 
-If you update your store product periodically (from some ERP system for example) it's a good idea to run the indexer manually after the product update. Also, if you use lot of catalog price rules and your product catalog is large you should run Nosto indexer periodically. 
+```shell
+php ./shell/indexer.php --reindex nosto_indexer
+```
+
+If you update your store product periodically (from some ERP system for example) it's a good idea to run the indexer manually after the product update. Also, if you use catalog price rules and your product catalog is large you should run the indexer periodically.
 
 ## Technical overview
 Nosto's product indexer uses Magento's built-in indexer logic. In practice Nosto indexer saves a serialized Nosto product object into a database. When Magento indicates that product data has been changed Nosto indexer will save the product data into the Nosto index if product data significant to Nosto was changed. 
