@@ -18,7 +18,7 @@ If you have a large product catalog or a high-traffic site, we recommend you swi
 
 When the indexer is run in this mode, all product updates are not instantaneously sent to Nosto, but instead deferred until the next cron execution.
 
-## Running indexer manually
+## Running the Indexer manually
 
 You can run a full reindex of the product catalog by using Magento's built-in CLI indexer. To reindex all products, run:
 
