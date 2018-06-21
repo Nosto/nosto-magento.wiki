@@ -75,9 +75,21 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
          * product, you could do something like this:
          *
          * $this->addTag2(Mage::getModel('my_extension/model')->getProductAttributes($product));
+         * 
+         * It is important to notice that the `addTag()` function receives a string as an argument
+         * and can be called multiple times in order to add multiple arguments.
+         *  If you call:
+         *  $this->addTag3('example1');
+         *  $this->addTag3('example2');
+         *  You will have `example1` and `example2` as in the tag3 field.
+         *
+         * The `setTag` function takes an array of strings as argument and 
+         * will override any previously assigned values to the tag:
+         *
+         * $this->setTag2(['example1', 'example2']);
+         * $this->setTag3(['example3']);
          */
-//        $this->setTag2(['example1', 'example2']);
-//        $this->setTag3(['example3']);
+
 
         // This can be removed when implementing this extension, it's here only to
         // check that the override works when implemented.
