@@ -7,6 +7,7 @@
   * [Managing Blocks](Managing-Blocks)
   * [Overriding Nosto functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [How to Resize Images](How-to-Resize-Images)
   * [Overriding Line Item Data](Overriding-Line-Item-data) 
   * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
