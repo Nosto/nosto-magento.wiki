@@ -29,7 +29,7 @@ In order to modify marketing permission detection you must create a small Magent
 </config>
 ```
 
-##### 2. The events config `app/code/My/Nosto/etc/events.xml`
+##### 2. The events config `app/code/My/Nosto/etc/config.xml`
 
 ```xml
 <?xml version="1.0"?>
