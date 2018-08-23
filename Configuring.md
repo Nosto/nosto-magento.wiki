@@ -1,10 +1,10 @@
-## Nosto account setup
+## Nosto Account Setup
 
 The extension creates a new menu item to the admin top menu during installation. Note that you may have to clear the cache for the menu item to show up.
 
 By clicking the menu item, you will be redirected to the Nosto account configuration page were you can create and manage your Nosto accounts. You will need a Nosto account for each store view in the installation.
 
-<img width="1440" alt="screen shot 2015-07-31 at 08 41 28" src="https://cloud.githubusercontent.com/assets/3352265/9001429/fa7b3996-375f-11e5-95f8-a187e25c4f3b.png">
+![screen shot 2018-04-09 at 13 47 12](https://user-images.githubusercontent.com/2778820/38494117-5de7fdf8-3bfd-11e8-86b2-45e10a0cf806.png)
 
 Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need to enter your own email to be able to activate your account. After clicking install, the window will refresh and show the account configuration.
 
@@ -12,11 +12,15 @@ You can also connect and existing Nosto account to a store, by using the link be
 
 You should now be able to view the default recommendations in your stores frontend by clicking the preview button on the page.
 
-<img width="1440" alt="screen shot 2015-07-31 at 08 43 18" src="https://cloud.githubusercontent.com/assets/3352265/9001440/36b246fc-3760-11e5-9053-aec641342188.png">
+![screen shot 2018-04-09 at 13 52 28](https://user-images.githubusercontent.com/2778820/38494118-5e042172-3bfd-11e8-980e-a1f5b65d40a6.png)
 
-## Advanced configuration
+## Advanced Configuration
 
 There is also an advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour:
+
+#### Send Custom Fields
+
+This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
 
 ### Image version
 
@@ -47,30 +51,26 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 ![pasted image at 2017_06_19 12_52 pm 1](https://user-images.githubusercontent.com/327432/27281480-bae4f9c0-54f4-11e7-8143-f20869757b22.png)
 
 
-### advanced-settings
+### Advanced Settings
 ![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
 
-### rating-and-reviews
+### Rating And Reviews
 ![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
 
-### scheduled-currency-rate-update
+### Scheduled Currency Rate Update
 ![screen shot 2018-04-06 at 15 40 58](https://user-images.githubusercontent.com/2778820/38488306-c1a52fd0-3beb-11e8-8cd9-ca55c1251285.png)
 
-### price-variation
+### Price Variation
 ![screen shot 2018-04-06 at 15 41 11](https://user-images.githubusercontent.com/2778820/38488307-c1c4b760-3beb-11e8-9b13-33e26c9b197b.png)
 
-### multi-currency
+### Multi Currency
 ![screen shot 2018-04-06 at 15 41 18](https://user-images.githubusercontent.com/2778820/38488308-c1e573d8-3beb-11e8-96c6-c8d1cde89934.png)
 
-### optional-attributes
+### Optional Attributes
 ![screen shot 2018-04-06 at 15 41 27](https://user-images.githubusercontent.com/2778820/38488310-c20536f0-3beb-11e8-9d4c-fec5e23b762a.png)
 
-### attributes-to-tags
+### Attributes To Tags
 ![screen shot 2018-04-06 at 15 41 43](https://user-images.githubusercontent.com/2778820/38488311-c2225276-3beb-11e8-8b0e-3eb6b5143b36.png)
 
-### currency-formats
+### Currency Formats
 ![screen shot 2018-04-06 at 15 41 59](https://user-images.githubusercontent.com/2778820/38488312-c23f9516-3beb-11e8-9e80-3d91b9711c18.png)
-
-# updated-first-steps
-![screen shot 2018-04-09 at 13 47 12](https://user-images.githubusercontent.com/2778820/38494117-5de7fdf8-3bfd-11e8-86b2-45e10a0cf806.png)
-![screen shot 2018-04-09 at 13 52 28](https://user-images.githubusercontent.com/2778820/38494118-5e042172-3bfd-11e8-980e-a1f5b65d40a6.png)
