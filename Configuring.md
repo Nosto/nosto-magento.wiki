@@ -18,10 +18,6 @@ You should now be able to view the default recommendations in your stores fronte
 
 There is also an advanced configuration section for the extension. It can be found under "System -> Configuration -> Services -> Nosto". Here you have some options for changing the extension behaviour:
 
-#### Send Custom Fields
-
-This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
-
 ### Image version
 
 This option determines which of the Magento image types is to be used for the product images in Nosto. By default, it is the "Base Image".
@@ -53,6 +49,11 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ### Advanced Settings
 ![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
+
+#### Send Custom Fields
+
+This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
+
 
 ### Rating And Reviews
 ![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
