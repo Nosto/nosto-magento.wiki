@@ -16,7 +16,7 @@ Nosto.addSkuToCart({productId: '123', skuId: '124'}, this)
 
 ![3.8.0](https://img.shields.io/badge/nosto-3.8.0-green.svg)
 
-As of version `3.8.0` it is also possible to add multiple products directly to cart, just use an array of objects containing the `productId` and the `skuId`.
+As of version `3.8.0` it is also possible to add multiple products to the cart by using an array of objects containing the `productId` and the `skuId`.
 
 The product id is the parent product that holds the variations, and the SKU is the variation itself. The parent id is needed in order to recognize which product was added and improve the recommendations.
 
