@@ -72,9 +72,15 @@ The rating and review dropdown allows you to select the rating and review provid
 ![screen shot 2018-04-06 at 15 41 11](https://user-images.githubusercontent.com/2778820/38488307-c1c4b760-3beb-11e8-9b13-33e26c9b197b.png)
 
 ### Multi Currency
+
+The multi-currency dropdown allows you to toggle the multi-currency feature. For more information on using multiple currencies, we recommend reading our guide on [multi-currency (exchange-rates)](https://github.com/Nosto/nosto-magento/wiki/Multi-Currency-(Exchange-Rates)).
+
 ![screen shot 2018-04-06 at 15 41 18](https://user-images.githubusercontent.com/2778820/38488308-c1e573d8-3beb-11e8-96c6-c8d1cde89934.png)
 
 ### Optional Attributes
+
+The optional attributes dropdowns allow you to select the EAV that will be used for the brand and the GTIN. Both the brand and GTIN fields are simple Magento attributes and therefore need to be manually selected.
+
 ![screen shot 2018-04-06 at 15 41 27](https://user-images.githubusercontent.com/2778820/38488310-c20536f0-3beb-11e8-9d4c-fec5e23b762a.png)
 
 ### Attributes To Tags
