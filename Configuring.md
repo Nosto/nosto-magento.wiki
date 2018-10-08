@@ -60,6 +60,9 @@ This option allow the merchant to enable/disable the sending of customer data to
 If this option is disabled no customer tagging is done by Nosto.
 
 ### Rating And Reviews
+
+The rating and review dropdown allows you to select the rating and review provider. For more information on leveraging this feature, we recommend reading our guide on [ratings and reviews](https://github.com/Nosto/nosto-magento/wiki/Ratings-&-Reviews).
+
 ![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
 
 ### Scheduled Currency Rate Update
