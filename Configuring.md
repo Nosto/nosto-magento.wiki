@@ -75,7 +75,13 @@ If this option is disabled no customer tagging is done by Nosto.
 ![screen shot 2018-04-06 at 15 41 27](https://user-images.githubusercontent.com/2778820/38488310-c20536f0-3beb-11e8-9d4c-fec5e23b762a.png)
 
 ### Attributes To Tags
+
+The attribute-to-tag mapper can be used to used to map certain Magento EAVs to Nosto's tags and custom fields. By default, Nosto maps all visible product EAVs to custom fields but this selector gives you granular control on which attributes are mapped.
+
 ![screen shot 2018-04-06 at 15 41 43](https://user-images.githubusercontent.com/2778820/38488311-c2225276-3beb-11e8-8b0e-3eb6b5143b36.png)
 
 ### Currency Formats
+
+The currency format section shows you all the defined currency formats in Magento. When recommendations are shown, Nosto will format all prices according to these format specifications.
+
 ![screen shot 2018-04-06 at 15 41 59](https://user-images.githubusercontent.com/2778820/38488312-c23f9516-3beb-11e8-9e80-3d91b9711c18.png)
