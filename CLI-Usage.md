@@ -1,4 +1,6 @@
-As of version `3.8.0`, the plugin adds a console command to reconnect accounts.
+It is possible to use a console command to reconnect the account. This process can be handy when your deployments are automated.
+
+![3.8.0](https://img.shields.io/badge/nosto-3.8.0-red.svg)
 
 ## Getting tokens from the Nosto Admin Panel.
 
