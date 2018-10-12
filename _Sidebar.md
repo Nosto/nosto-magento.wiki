@@ -12,6 +12,7 @@
   * [Prevent indexing certain products](Prevent-indexing-certain-products)
   * [Developing & Contributing](Developing)
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
+  * [CLI Usage](CLI-Usage)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
