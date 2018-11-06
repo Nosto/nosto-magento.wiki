@@ -12,6 +12,16 @@ The first argument is a javascript object containing the id of the configurable 
 Nosto.addSkuToCart({productId: '123', skuId: '124'}, this)
 ```
 
+### Leveraging Quantities
+
+![3.8.0](https://img.shields.io/badge/nosto-3.8.0-red.svg)
+
+As of version `3.8.0` you can also pass the quantity as a parameter.
+
+```javascript
+Nosto.addSkuToCart({productId: '425', skuId: '310'}, this, 5)
+```
+
 ### Adding Multiple Products
 
 ![3.8.0](https://img.shields.io/badge/nosto-3.8.0-green.svg)
