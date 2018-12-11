@@ -8,9 +8,6 @@ If you were to extend the product model using the example given above, you would
 
 **NOTE:** Please note that in order to verify the changes using the debug-toolbar, you must have a Nosto account for the given store.
 
-# Adding custom marketing permission detection
-In order to modify marketing permission detection you must create a small Magento module. Start by following the steps described in the wiki page [Overriding or extending functionalities](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities).
-
 ## Required files and configurations
 
 ##### 1. The module configuration `app/code/local/My/Nosto/etc/config.xml`
