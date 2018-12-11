@@ -1,3 +1,5 @@
+Nosto for Magento natively supports variations. 
+
 ![3.0.0](https://img.shields.io/badge/nosto-3.0.0-green.svg)
 
 ### What are variations?
