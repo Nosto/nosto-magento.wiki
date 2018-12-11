@@ -48,6 +48,22 @@ Creating an override requires a few files to be created. Follow the guide below 
 
 In the example configuration above we are overriding Nosto's Product and Order models. See full example how to override Product data [from here](https://github.com/Nosto/nosto-magento/wiki/Overriding-Product-Data)
 
+## Enabling the plugin
+
+The module does not need to be explicitly installed. Assuming that you have followed the instructions above, your module should be automatically enabled. You can verify this by running the following command.
+
+```shell
+./mage list-installed
+```
+
+## Disabling the plugin
+
+There is no way to disable a module without uninstalling it and removing all files. In order to remove it, you will need to either remove all the associated files manually or run the following command.
+
+```shell
+./mage uninstall community MyNosto
+```
+
 ## Verifying
 
 Once you have overridden the associated model and customised whatever fields you may need, you should verify that it, in fact, working as expected.
