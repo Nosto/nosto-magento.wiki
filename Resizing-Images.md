@@ -1,7 +1,11 @@
-In order to resize images to a desired width/height, you can use a built in Nosto re-sizer function.
+In order to use images with custom dimensions, you can use a built-in Magento re-sizer function to generate image URLs with the correct dimensions and you will need to amend the product model.
 
-1 - Make sure you have already overridden the product data, you can check the [instructions here](Overriding-Product-Data). <br>
-2 - In the overridden product model file `app/code/local/My/Nosto/Model/Meta/Product.php` define the height and width you want. In case you want a square image, only the first parameter is required.
+Start by reading [how to extend Nosto module](https://github.com/Nosto/nosto-magento2/wiki/Extending-Nosto's-Module) and [how to alter Nosto product data](https://github.com/Nosto/nosto-magento2/wiki/Overriding-Product-Data).
+
+**Note:** In case you want a square image, only the first parameter is required.
+
+File `app/code/local/My/Nosto/Model/Meta/Product.php`
+
 ```php
 <?php
 
@@ -31,7 +35,4 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
         return true;
     }
 }
-
 ```
-
-3 - Clear Magento cache.
