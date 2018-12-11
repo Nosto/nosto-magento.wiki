@@ -12,7 +12,9 @@ If you were to extend the product model using the example given above, you would
 In order to modify marketing permission detection you must create a small Magento module. Start by following the steps described in the wiki page [Overriding or extending functionalities](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities).
 
 ## Required files and configurations
-##### 1. The main module file `app/etc/modules/My_Nosto.xml`
+
+##### 1. The module configuration `app/code/local/My/Nosto/etc/config.xml`
+
 ```xml
 <?xml version="1.0"?>
 <config>
@@ -27,6 +29,8 @@ In order to modify marketing permission detection you must create a small Magent
     </modules>
 </config>
 ```
+
+
 
 ##### 2. The events config `app/code/My/Nosto/etc/config.xml`
 
