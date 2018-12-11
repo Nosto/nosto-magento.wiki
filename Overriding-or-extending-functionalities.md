@@ -2,9 +2,11 @@ You can extend the functionality of Nosto extension and modify what data is sent
 
 In order to extend Nosto extension's functionality (methods, data, etc.) you must create a small Magento extension. This way, you can override the product model, order model or any other functionality provided by Nosto extension.
 
-You need two configuration files for your custom extension: the main module file and the actual module configuration that defines the overrides.
+## Directory Structure
 
-The main module file in `app/etc/modules/My_Nosto.xml`
+Creating an override requires a few files to be created. Follow the guide below and simply copy-paste the content into the specified locations. This will form the scaffold of your new override.
+
+##### 1. The module definition `app/etc/modules/My_Nosto.xml`
 
 ```xml
 <?xml version="1.0"?>
@@ -21,7 +23,7 @@ The main module file in `app/etc/modules/My_Nosto.xml`
 </config>
 ```
 
-The module config file in `app/code/local/My/Nosto/etc/config.xml`
+##### 2. The module configuration `app/code/local/My/Nosto/etc/config.xml`
 
 ```xml
 <?xml version="1.0"?>
