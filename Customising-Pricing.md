@@ -1,7 +1,8 @@
-In order to use images with custom dimensions, you can use a built-in Magento re-sizer function to generate image URLs with the correct dimensions and you will need to amend the product model.
+If your store uses customized price handling or 3rd party module for product prices you might need to amend the custom price handling to Nosto module as well.
 
 Start by reading [how to extend Nosto module](https://github.com/Nosto/nosto-magento/wiki/Extending-Nosto's-Module) and [how to alter Nosto product data](https://github.com/Nosto/nosto-magento/wiki/Overriding-Product-Data).
 
+**Note:** In order to use custom pricing in Nosto, you must amend the prices to Nosto's product model and handle the correct active variation. Please note that when using customized pricing you should disable the multi-currency method from the Nosto module's setting in Magento.
 
 File `app/code/local/My/Nosto/Model/Meta/Product.php`
 
@@ -21,15 +22,9 @@ class My_Nosto_Model_Meta_Product extends Nosto_Tagging_Model_Meta_Product
     public function loadData(Mage_Catalog_Model_Product $product, Mage_Core_Model_Store $store = null)
     {
         parent::loadData($product, $store);
-
-        $height = 300; 
-        $width = 200;
         
-        $image = (string)Mage::helper('catalog/image')
-            ->init($product, 'thumbnail')
-            ->resize($height, $width);
-        
-        $this->setImageUrl($image);
+        $this->setPrice(111.11);
+        $this->setListPrice(222.22);
 
         return true;
     }
