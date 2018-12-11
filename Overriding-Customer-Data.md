@@ -1,3 +1,5 @@
+In order to modify the customer data that is sent to Nosto, you need to create your own extension. Please read the basics on [how to extend or override data in Nosto extension](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities)
+
 ## Verifying
 
 Once you have overridden the product model and customised whatever fields you may need, you should verify that it, in fact, working as expected.
