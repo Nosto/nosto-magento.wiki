@@ -26,7 +26,7 @@ You can override the product model Nosto extension uses as data source for both 
 </config>
 ```
 
-##### 1. The overridden product model `app/code/local/My/Nosto/Model/Meta/Product.php`
+##### 2. The overridden product model `app/code/local/My/Nosto/Model/Meta/Product.php`
 
 ```php
 <?php
