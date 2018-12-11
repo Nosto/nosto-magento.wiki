@@ -27,7 +27,7 @@ Please [read here the basics how to alter the functionalities of Nosto extension
 </config>
 ```
 
-And the overridden line item model file in `app/code/local/My/Nosto/Model/Item.php`
+##### 2. The overridden line item model `app/code/local/My/Nosto/Model/Item.php`
 
 ```php
 <?php
