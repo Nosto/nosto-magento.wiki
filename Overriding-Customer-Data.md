@@ -7,3 +7,107 @@ A simple way to verify that the changes are working would be to view any product
 If you were to extend the product model using the example given above, you would see that the "Tags" field in the debug-toolbar will read "nosto".
 
 **NOTE:** Please note that in order to verify the changes using the debug-toolbar, you must have a Nosto account for the given store.
+
+# Adding custom marketing permission detection
+In order to modify marketing permission detection you must create a small Magento module. Start by following the steps described in the wiki page [Overriding or extending functionalities](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities).
+
+## Required files and configurations
+##### 1. The main module file `app/etc/modules/My_Nosto.xml`
+```xml
+<?xml version="1.0"?>
+<config>
+    <modules>
+        <My_Nosto>
+            <active>true</active>
+            <codePool>local</codePool>
+            <depends>
+                <Nosto_Tagging/>
+            </depends>
+        </My_Nosto>
+    </modules>
+</config>
+```
+
+##### 2. The events config `app/code/My/Nosto/etc/config.xml`
+
+```xml
+<?xml version="1.0"?>
+<config>
+    <modules>
+        <My_Nosto>
+            <version>0.1.0</version>
+        </My_Nosto>
+    </modules>
+    <global>
+        <models>
+            <nosto_tagging>
+                <rewrite>
+                    <meta_order_buyer>My_Nosto_Model_Meta_Order_Buyer</meta_order_buyer>
+                </rewrite>
+            </nosto_tagging>
+        </models>
+        <blocks>
+            <nosto_tagging>
+                <rewrite>
+                    <customer>My_Nosto_Block_Customer</customer>
+                </rewrite>
+            </nosto_tagging>
+        </blocks>
+    </global>
+</config>
+```
+
+##### 3. The customer block `app/code/local/My/Nosto/Block/Customer.php`
+
+```php
+<?php
+
+    /**
+     * Overridden customer block data.
+     * This model is used as the data source when generating the tagging elements
+     * on the customer page, and when making server-to-server API calls to Nosto.
+     */
+    class My_Nosto_Block_Customer extends Nosto_Tagging_Block_Customer
+    {
+        /**
+         * @inheritdoc
+         */
+        public function getNostoCustomer()
+        {
+            $nostoCustomer = parent::getNostoCustomer();
+
+            if ($nostoCustomer->getEmail()) {
+                // Do your extra validation here
+            }
+
+            return $nostoCustomer;
+        }
+    }
+
+```
+##### 4. The buyer model `app/code/local/My/Nosto/Model/Meta/Order/Buyer.php`
+```php
+<?php
+
+    /**
+     * Overridden buyer meta data model.
+     * This model is used as the data source when
+     * making server-to-server API calls to Nosto.
+     */
+    class My_Nosto_Model_Meta_Order_Buyer extends Nosto_Tagging_Model_Meta_Order_Buyer
+    {
+        /**
+         * @inheritdoc
+         */
+        public function loadData(Mage_Sales_Model_Order $order)
+        {
+            parent::loadData($order);
+
+            if ($this->getEmail()) {
+                // Do your extra validation here
+            }
+
+            return true;
+        }
+    }
+```
