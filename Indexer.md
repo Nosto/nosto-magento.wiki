@@ -6,6 +6,8 @@ The indexer can be used drastically improve the performance of synchronizing the
 
 ![](https://user-images.githubusercontent.com/327432/35354334-613df920-0152-11e8-9348-6d8703d2ad4d.png)
 
+Nosto's product indexer uses Magento's built-in indexer logic. In practice, Nosto indexer saves a serialized Nosto product object into a database. When Magento indicates that product data has been changed Nosto indexer will save the product data into the Nosto index if product data significant to Nosto was changed. When the indexer is used, product API calls to Nosto are made only when Nosto product data has been changed.  
+
 ## Indexing Mode: Update On Save
 
 We recommend you keep your indexer mode to be "Update on Save" and this is the default mode.
@@ -33,10 +35,3 @@ If you update your store product periodically (from some ERP system for example)
 Please note that product data indexing for Nosto products is disabled by default. You must enable the indexing from Nosto extension's settings in Magento.
 
 <img width="1625" alt="configuration___system___magento_admin" src="https://user-images.githubusercontent.com/15191701/44197257-d64db680-a146-11e8-8de7-4a429a1a07b1.png">
-   
-
-## Technical overview
-Nosto's product indexer uses Magento's built-in indexer logic. In practice Nosto indexer saves a serialized Nosto product object into a database. When Magento indicates that product data has been changed Nosto indexer will save the product data into the Nosto index if product data significant to Nosto was changed. 
-
-When indexer is used, product API calls to Nosto are made only when Nosto product data has been changed.  
-  
