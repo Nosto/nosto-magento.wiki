@@ -1,8 +1,10 @@
 You can override the product model Nosto extension uses as data source for both the tagging in the store front and the API calls. Please [read here the basics how to alter the functionalities of Nosto extension](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities). 
 
-Please note that as of extension version > 3.0.0 you must use getters and setters to populate and access Nosto product object attributes.
+**Note:** As of extension version > 3.0.0 you must use getters and setters to populate and access Nosto product object attributes.
 
-The module config file in `app/code/local/My/Nosto/etc/config.xml`
+## Required files and configurations
+
+##### 1. The module configuration `app/code/local/My/Nosto/etc/config.xml`
 
 ```xml
 <?xml version="1.0"?>
@@ -24,7 +26,7 @@ The module config file in `app/code/local/My/Nosto/etc/config.xml`
 </config>
 ```
 
-And the overridden product model file in `app/code/local/My/Nosto/Model/Meta/Product.php`
+##### 1. The overridden product model `app/code/local/My/Nosto/Model/Meta/Product.php`
 
 ```php
 <?php
