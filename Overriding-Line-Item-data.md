@@ -2,7 +2,9 @@ By default you do not need to make changes to the line item handling. Nosto's ex
 
 Please [read here the basics how to alter the functionalities of Nosto extension](https://github.com/Nosto/nosto-magento/wiki/Overriding-or-extending-functionalities). 
 
-The module config file in `app/code/local/My/Nosto/etc/config.xml`
+## Required files and configurations
+
+##### 1. The module configuration `app/code/local/My/Nosto/etc/config.xml`
 
 ```xml
 <?xml version="1.0"?>
