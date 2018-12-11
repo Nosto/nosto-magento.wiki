@@ -25,7 +25,7 @@
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
-  * [Automatic Catalog Price Rule Update](Automatic-Catalog-Price-Rule-Update)
+  * [Catalog Price Rules](Catalog-Price-Rules)
 * Integrations
   * [Using Yotpo](Using-Yotpo)
   * [Using Klarna](Using-Klarna)
