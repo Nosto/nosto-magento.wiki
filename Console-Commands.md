@@ -1,4 +1,4 @@
-It is possible to use a console command to reconnect the account. This process can be handy when your deployments are automated.
+It is possible to use a console command to reconnect or remove the account. This process can be handy when your deployments are automated.
 
 ![3.8.0](https://img.shields.io/badge/nosto-3.8.0-red.svg)
 
@@ -46,3 +46,22 @@ php -f app/code/community/Nosto/Tagging/shell/reconnect.php -- \
 ![image](https://user-images.githubusercontent.com/2778820/44988170-6e92ca80-af92-11e8-9f38-aacd73f7a4f9.png)
 
 
+## Using the Console Command to Remove Your Nosto Account
+This command is used to disconnect an existing account from your store.
+
+The script file should be available in the `%nosto_installation_root%/shell/remove.php`.<br>
+
+If you have installed the extension through modman, the installation root directory should be under `%magento_root%/.modman/nosto-magento`. <br>
+
+If you have installed via Magento Connect or via package upload, the extension should be in the ` app/code/community/Nosto/Tagging` directory. <br>
+
+In order to use this command with non-interactive installation scripts, you should pass all the parameters via command line arguments.
+
+![image](https://user-images.githubusercontent.com/44775916/49878267-d24d4f00-fe2f-11e8-85bc-d0395caed695.png)
+
+#### Command Example:
+```bash
+php -f app/code/community/Nosto/Tagging/shell/remove.php -- \                                  
+--scope-code STORE_VIEW_SCOPE_CODE
+```
+![image](https://user-images.githubusercontent.com/44775916/49878573-949cf600-fe30-11e8-85a9-981cd4b74b9a.png)
