@@ -39,34 +39,6 @@ Moving the topmost recommendation block on the category page to be positioned af
     </nosto_move_category_recommendations>
 ```
 
-### Replacing Magento's product recommendations with Nosto recommendations
-
-To replace Magento's product recommendations you must unset the block that outputs Magento recommendations and insert Nosto block as a replacement. If you want to for example replace Magento's "Related products" with Nosto recommendations you must unset `upsell_products` and replace the block with Nosto element block. The XML example can be found below. In the example we are replacing Magento's related products with Nosto slot `nosto-page-product2`.
-
-```xml
-<?xml version="1.0"?>
-<layout version="1.0.0">
-    <catalog_product_view>
-        <reference name="content">
-            <action method="unsetChild">
-                <name>nosto.page.product2</name>
-            </action>
-            <reference name="product.info">
-                <action method="unsetChild">
-                    <name>related_products</name>
-                </action>
-            </reference>
-            <block type="nosto_tagging/element" after="product.info" name="nosto.page.product2" template="nostotagging/element.phtml">
-                <action method="setData">
-                    <name>div_id</name>
-                    <value>nosto-page-product2</value>
-                </action>
-            </block>
-        </reference>
-    </catalog_product_view>
-</layout>
-```
-
 ### Removing recommendations
 
 To remove the default recommendation blocks from being rendered by the extension, you can remove them from the layout. This is useful in case you wish to include the recommendations yourself in your theme, but want to keep the rest of the extension functionality.
