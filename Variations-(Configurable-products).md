@@ -10,7 +10,6 @@ Once variations are enabled, you will be able to preview by navigating any produ
 
 ![Preview configurable products](https://user-images.githubusercontent.com/15191701/36896676-3eb4f660-1e1c-11e8-9814-a50a235362e3.png)
 
-
 ### What fields are used?
 
 * **Availability**: The availability of each variant is tracked individually while the availability of the whole products is defined by the cumulative availability of all variants. If all variants are out of stock, only then will the parent product be considered out of stock.
@@ -22,7 +21,6 @@ Once variations are enabled, you will be able to preview by navigating any produ
 * **Image**: The image of the actual variant is used. If the variant has multiple images, the main image is used. At this point, variants cannot have multiple images
 
 * **Identifier**: The identifier of the variant is the internal Magento identifier of the product.
-
 
 ### Can variations be added to cart directly?
 
@@ -46,6 +44,4 @@ Enabling variations will impact performance as more queries are executed against
 
 It is recommended that you use a production-grade full-page caching mechanism (FPC.) or enable Nosto indexer in your Magento.
 
-
-
-
+→ Learn more about the [Indexer](https://github.com/Nosto/nosto-magento/wiki/Bulk-Product-Updates)
