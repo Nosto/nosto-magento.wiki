@@ -61,7 +61,7 @@ If this option is disabled no customer tagging is done by Nosto.
 
 ### Rating And Reviews
 
-The rating and review dropdown allows you to select the rating and review provider. For more information on leveraging this feature, we recommend reading our guide on [ratings and reviews](https://github.com/Nosto/nosto-magento/wiki/Ratings-&-Reviews).
+The rating and review dropdown allows you to select the rating and review provider. For more information on leveraging this feature, we recommend reading our guide on [ratings and reviews](Ratings-&-Reviews).
 
 ![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
 
@@ -73,7 +73,7 @@ The rating and review dropdown allows you to select the rating and review provid
 
 ### Multi Currency
 
-The multi-currency dropdown allows you to toggle the multi-currency feature. For more information on using multiple currencies, we recommend reading our guide on [multi-currency (exchange-rates)](https://github.com/Nosto/nosto-magento/wiki/Multi-Currency-(Exchange-Rates)).
+The multi-currency dropdown allows you to toggle the multi-currency feature. For more information on using multiple currencies, we recommend reading our guide on [multi-currency (exchange-rates)](Multi-Currency-(Exchange-Rates)).
 
 ![screen shot 2018-04-06 at 15 41 18](https://user-images.githubusercontent.com/2778820/38488308-c1e573d8-3beb-11e8-96c6-c8d1cde89934.png)
 
