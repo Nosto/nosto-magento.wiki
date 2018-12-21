@@ -16,3 +16,11 @@ The extension relies on observers to detect changes to the catalog and synchroni
 The inventory-level metadata collection is disabled by default. You can toggle the inventory-level metadata collection by navigating to the configuration page and toggling **Send inventory level to Nosto** under the **Advanced settings** section.
 
 ![Inventory-Level Metadata Settings](https://user-images.githubusercontent.com/327432/31169781-780ffbe2-a902-11e7-8c10-763c0c560b48.png)
+
+
+## Enabling / Disabling Inventory-Level Sync After Purchase
+
+In some cases, syncing the inventory level after a purchase might add some loading time to the `thank you` page.
+As of version `3.7.8`, you can disable it and leave this operation for a later time when running the indexer or updating the product manually.
+
+![configuration___system___magento_admin](https://user-images.githubusercontent.com/2778820/50331528-a143dd00-0507-11e9-9b21-674e7746f4b5.png)
