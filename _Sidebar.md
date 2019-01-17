@@ -1,5 +1,6 @@
 * [Installing](Installing)
 * [Disconnecting](Disconnecting-Nosto-From-Store-Front)
+* [Uninstalling](Uninstalling)
 * [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
