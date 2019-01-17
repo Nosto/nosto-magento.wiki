@@ -1,34 +1,14 @@
-The preferred way of installing the extension is through the Magento Connect Manager. It can, however, also be installed as a local extension package or directly from the GitHub repository if needed.
+There are multiple ways of uninstalling the extension and the correct method depends upon how the extension was installed.
 
-For development purposes it is recommended to use the repository approach, as you can then easily keep track of any changes while having the extension installed in Magento.
+### Uninstalling via the command-line (CLI)
 
-## Uninstalling via Magento Connect
-
-The preferred way of installing the extension is through Magento Connect.
-
-* Open the Magento Connect Manager from your Magento backend, and click the connect link under the "Install New Extensions" section
-* Search for the Nosto extension to find the Nosto extension page
-* Click the "Install Now" button and copy the install link
-* Go back to your Magento installation and paste the link into the text field under the "Install New Extensions" section and click "install"
-* Wait for the the installation to finish and go back to the Magento admin
-
-## Installing via a direct download (TGZ)
-
-The extension package archive can be obtained from the projects [releases](https://github.com/Nosto/nosto-magento-extension/releases) page on GitHub.
-
-> **Note:** do **NOT** download the "source code" as that will not include the needed dependencies for the extension, instead use the "Nosto_Tagging-x.x.x.tgz" archive.
-
-### Using Magento Connect Manager
-
-The extension can also be installed as a local package by uploading the extension package archive manually in the Magento Connect Manager.
-
-### Using the command-line (CLI)
-
-Once you have downloaded the TGZ file, use the `mage` CLI to install the package:
+In some cases, it may be possible to uninstall the extension using the `mage` CLI.
 
 ```
-./mage install-file Nosto_Tagging-x.x.x.tgz
+./mage uninstall community Nosto_Tagging
 ```
+
+**Note::** Even though your package is installed, the Magento CLI might fail to be able to remove it, in which case you will see an error "uninstall: Package is not installed". In this case, you will need to manually remove the extension.
 
 ## Uninstalling via Modman
 
