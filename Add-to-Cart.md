@@ -14,7 +14,7 @@ Nosto.addSkuToCart({productId: '123', skuId: '124'}, this)
 
 ### Leveraging Quantities
 
-![3.8.0](https://img.shields.io/badge/nosto-3.8.0-red.svg)
+![3.8.0](https://img.shields.io/badge/nosto-3.8.0-green.svg)
 
 As of version `3.8.0` you can also pass the quantity as a parameter.
 
