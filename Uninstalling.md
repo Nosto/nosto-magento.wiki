@@ -18,3 +18,9 @@ If you've installed the extension using Modman, it is recommended that you unins
 modman undeploy nosto-magento
 modman remove nosto-magento
 ```
+
+## Uninstalling via Magento Connect Manager
+
+If your package was installed via Magento Connect Manager, you can uninstall it via Magento Connect Manager. 
+
+Open the Magento Connect Manager by navigating to "System" > "Magento Connect" > "Magento Connect Manager". Locate the section in the Magento Connect Manager labeled "Manage Existing Extensions". Find the Nosto entry and from the drop-down, select "Uninstall".
