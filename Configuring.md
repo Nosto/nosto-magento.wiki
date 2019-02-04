@@ -53,6 +53,7 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 **Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Advanced Settings
+
 ![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
 
 #### Send Custom Fields
@@ -63,8 +64,7 @@ This option enables sending product attributes as custom fields to Nosto. The in
 
 #### Enable Customer Data Sending
 
-This option allow the merchant to enable/disable the sending of customer data to Nosto. 
-If this option is disabled no customer tagging is done by Nosto.
+This option allows the merchant to enable/disable the sending of customer data to Nosto. If this option is disabled no customer tagging is done by Nosto.
 
 ### Rating And Reviews
 
@@ -99,6 +99,8 @@ The multi-currency dropdown allows you to toggle the multi-currency feature. For
 The optional attributes dropdowns allow you to select the EAV that will be used for the brand and the GTIN. Both the brand and GTIN fields are simple Magento attributes and therefore need to be manually selected.
 
 ![screen shot 2018-04-06 at 15 41 27](https://user-images.githubusercontent.com/2778820/38488310-c20536f0-3beb-11e8-9d4c-fec5e23b762a.png)
+
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Attributes To Tags
 
