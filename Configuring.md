@@ -78,6 +78,9 @@ The rating and review dropdown allows you to select the rating and review provid
 ![screen shot 2018-04-06 at 15 40 58](https://user-images.githubusercontent.com/2778820/38488306-c1a52fd0-3beb-11e8-8cd9-ca55c1251285.png)
 
 ### Price Variation
+
+The price-variation dropdown allows you to enable support the customer group pricing and catalog price rules. For more information on using price variations, we recommend reading our guide on [customer group pricing and catalog price rules](Customer-Group-Pricing).
+
 ![screen shot 2018-04-06 at 15 41 11](https://user-images.githubusercontent.com/2778820/38488307-c1c4b760-3beb-11e8-9b13-33e26c9b197b.png)
 
 ### Multi Currency
