@@ -23,8 +23,8 @@ Every time a product is updated in the store, e.g. the price is changed, the inf
 All orders that are placed in the store are also sent to Nosto. This is done to keep track of the orders that were a direct result of the product recommendations, i.e. when a user clicks a product in the recommendation,
 adds it to the shopping cart and places the order.
 
-Nosto also keeps track of the order statuses, i.e. when an order is changed to "paid" or "canceled" the order is updated over an API.
-Note that Nosto has a time window of 30 minutes to cancelled orders be taken into account.
+Nosto also keeps track of the order statuses, i.e. when an order is changed to "paid" or "canceled" the order is updated over an API.<br>
+Note that Nosto has a time window of 30 minutes for cancelled orders be taken into account.
 
 All you need to take Nosto into use in your store is to install the extension and create a Nosto account for your store. This is as easy as clicking a button, so read on.
 
