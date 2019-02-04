@@ -32,6 +32,8 @@ This panel has tree image version to choose from:
 
 The extension always fetches the original version of the image and not a resized one. Nosto stores a copy of the original image and resizes, crops and saves the thumbnail to it's CDN.
 
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
+
 ### Brand Attribute
 
 This option determines the Magento EAV attribute whose value will be used as the Brand attribute.
@@ -40,12 +42,15 @@ This option determines the Magento EAV attribute whose value will be used as the
 
 This dropdown will list all the attributes available. Choose the appropriate one and click "Save". You can validate that the change has taken effect by navigating a product page and using the Nosto Debug Tool to check the value of the Brand attribute.
 
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
+
 ### URL Configuration
 
 This option removes the trailing `___store` parameter from the product URLs. If you have only a single-store view or would like to enable clean URLs, this can be toggled on.
 
 ![pasted image at 2017_06_19 12_52 pm 1](https://user-images.githubusercontent.com/327432/27281480-bae4f9c0-54f4-11e7-8143-f20869757b22.png)
 
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Advanced Settings
 ![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
@@ -53,6 +58,8 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 #### Send Custom Fields
 
 This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
+
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 #### Enable Customer Data Sending
 
@@ -64,6 +71,8 @@ If this option is disabled no customer tagging is done by Nosto.
 The rating and review dropdown allows you to select the rating and review provider. For more information on leveraging this feature, we recommend reading our guide on [ratings and reviews](Ratings-&-Reviews).
 
 ![screen shot 2018-04-06 at 15 40 50](https://user-images.githubusercontent.com/2778820/38488300-b85a0496-3beb-11e8-90cb-b6e82c0389b1.png)
+
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Scheduled Currency Rate Update
 ![screen shot 2018-04-06 at 15 40 58](https://user-images.githubusercontent.com/2778820/38488306-c1a52fd0-3beb-11e8-8cd9-ca55c1251285.png)
@@ -77,6 +86,8 @@ The multi-currency dropdown allows you to toggle the multi-currency feature. For
 
 ![screen shot 2018-04-06 at 15 41 18](https://user-images.githubusercontent.com/2778820/38488308-c1e573d8-3beb-11e8-96c6-c8d1cde89934.png)
 
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
+
 ### Optional Attributes
 
 The optional attributes dropdowns allow you to select the EAV that will be used for the brand and the GTIN. Both the brand and GTIN fields are simple Magento attributes and therefore need to be manually selected.
@@ -88,6 +99,8 @@ The optional attributes dropdowns allow you to select the EAV that will be used 
 The attribute-to-tag mapper can be used to used to map certain Magento EAVs to Nosto's tags and custom fields. By default, Nosto maps all visible product EAVs to custom fields but this selector gives you granular control on which attributes are mapped.
 
 ![screen shot 2018-04-06 at 15 41 43](https://user-images.githubusercontent.com/2778820/38488311-c2225276-3beb-11e8-8b0e-3eb6b5143b36.png)
+
+**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Currency Formats
 
