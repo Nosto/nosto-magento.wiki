@@ -56,12 +56,6 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
 
-#### Realtime Product Updates
-
-This option toggles the sending of product information over the API. If this option is disabled, no API calls will be made to Nosto and Nosto will rely on crawling your site periodically to keep the catalog in sync.
-
-**Note:** We recommend keeping this option enabled.
-
 #### Send Custom Fields
 
 This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
@@ -71,24 +65,6 @@ This option enables sending product attributes as custom fields to Nosto. The in
 #### Enable Customer Data Sending
 
 This option allows the merchant to enable/disable the sending of customer data to Nosto. If this option is disabled no customer tagging is done by Nosto.
-
-#### Send Alternative Images
-
-This option toggles the sending of information about a product's alternative images to Nosto. If this feature is disabled, only the information of the product's main image will be sent.
-
-**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
-
-#### Send Inventory Levels
-
-This option toggles the sending of information about a product's inventory quantities to Nosto. If this feature is disabled, only the product's availability is sent and no inventory quantity information is sent.
-
-**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
-
-#### Send SKU / Variation Data
-
-This option enables sending information about configurable products to Nosto. If this option is disabled, no information about child configurable products are sent to Nosto. For more information on leveraging this feature, we recommend reading our guide on [variations](Variations-(Configurable-Products)).
-
-**Note:** A full [reindex of your store](https://help.nosto.com/settings-and-troubleshooting-faq/tools-product-reindexupdate) is required after this configuration is changed.
 
 ### Rating And Reviews
 
