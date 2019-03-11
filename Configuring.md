@@ -54,7 +54,7 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ### Advanced Settings
 
-![screen shot 2018-04-06 at 15 40 42](https://user-images.githubusercontent.com/2778820/38488168-31b07592-3beb-11e8-9346-0455f5ba2b5c.png)
+![image](https://user-images.githubusercontent.com/2778820/54123017-48e5f280-4407-11e9-9129-18d3461771a9.png)
 
 #### Send Custom Fields
 
@@ -65,6 +65,10 @@ This option enables sending product attributes as custom fields to Nosto. The in
 #### Enable Customer Data Sending
 
 This option allows the merchant to enable/disable the sending of customer data to Nosto. If this option is disabled no customer tagging is done by Nosto.
+
+#### Indexer Memory
+From version `3.9.0` you can now limit the amount of PHP memory available for the Nosto indexer process.
+Having a large catalog you may increase this value to allow the process to be completed.
 
 ### Rating And Reviews
 
