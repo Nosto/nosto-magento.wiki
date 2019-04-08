@@ -71,6 +71,9 @@ This option allows the merchant to enable/disable the sending of customer data t
 From version `3.9.0` you can now limit the amount of PHP memory available for the Nosto indexer process.
 Having a large catalog you may increase this value to allow the process to be completed.
 
+#### Add product published date to tagging
+Set this to `Yes` if you want to send the date a product has been added to Magento's catalog to Nosto.
+
 ### Rating And Reviews
 
 The rating and review dropdown allows you to select the rating and review provider. For more information on leveraging this feature, we recommend reading our guide on [ratings and reviews](Ratings-&-Reviews).
