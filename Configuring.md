@@ -54,7 +54,8 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ### Advanced Settings
 
-![image](https://user-images.githubusercontent.com/2778820/54123017-48e5f280-4407-11e9-9129-18d3461771a9.png)
+![Screenshot 2019-04-08 at 16 24 40](https://user-images.githubusercontent.com/2778820/55727690-33221800-5a1b-11e9-9d40-8dde981ee29d.png)
+
 
 #### Send Custom Fields
 
