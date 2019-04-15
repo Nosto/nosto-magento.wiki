@@ -54,8 +54,10 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ### Advanced Settings
 
-![Screenshot 2019-04-08 at 16 24 40](https://user-images.githubusercontent.com/2778820/55727690-33221800-5a1b-11e9-9d40-8dde981ee29d.png)
+![image](https://user-images.githubusercontent.com/2778820/56135456-76d7cd00-5f99-11e9-9bbc-9976e00ac4fd.png)
 
+#### Category sorting (experimental)
+If you'd like to sort your category pages using Nosto, set this to yes and in the category page, a switch for `Personalized for you` and `Top Products` will be shown.
 
 #### Send Custom Fields
 
