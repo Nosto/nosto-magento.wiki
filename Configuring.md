@@ -56,9 +56,6 @@ This option removes the trailing `___store` parameter from the product URLs. If 
 
 ![image](https://user-images.githubusercontent.com/2778820/56135456-76d7cd00-5f99-11e9-9bbc-9976e00ac4fd.png)
 
-#### Category sorting (experimental)
-If you'd like to sort your category pages using Nosto, set this to yes and in the category page, a switch for `Personalized for you` and `Top Products` will be shown.
-
 #### Send Custom Fields
 
 This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
