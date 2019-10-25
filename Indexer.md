@@ -1,5 +1,7 @@
 Nosto for Magento adds a customer indexer to the existing Magento indexer.
 
+> NOTE: This feature has been removed from the extension after version 4.0.0
+
 ![3.5.0](https://img.shields.io/badge/nosto-3.5.0-green.svg)
 
 The indexer can be used drastically improve the performance of synchronizing the product catalog with Nosto and also generating the product tagging in store front. The indexer can be found by navigating to the **Index Management** view in the Magento settings.
