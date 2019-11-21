@@ -24,3 +24,9 @@ In some cases, syncing the inventory level after a purchase might add some loadi
 As of version `3.7.8`, you can disable it and leave this operation for a later time when running the indexer or updating the product manually.
 
 ![configuration___system___magento_admin](https://user-images.githubusercontent.com/2778820/50331528-a143dd00-0507-11e9-9b21-674e7746f4b5.png)
+
+## Defining the attribute for supplier cost
+
+You can define the attribute to be used for supplier cost from the extension's settings under `Optional attributes`.  
+
+![Configuration___System___Magento_Admin](https://user-images.githubusercontent.com/15191701/69333792-0fd27300-0c62-11ea-9dbf-7aaf2f78891c.png)
